@@ -1,0 +1,300 @@
+# czas
+der Zeitraum|Zeiträume|okres; przedział czasu|Der Kurs findet in einem {Zeitraum} von sechs Wochen statt.|
+die Epoche|+n|epoka|Der Barock ist eine {Epoche} der Kunstgeschichte.|
+die Dauer|-|czas trwania; okres trwania|Die {Dauer} des Fluges beträgt zwei Stunden.|
+der Anlass|Anlässe|okazja; powód|Zu diesem feierlichen {Anlass} trage ich einen Anzug.|
+das Jubiläum|Jubiläen|jubileusz|Die Firma feiert ihr hundertjähriges {Jubiläum}.|
+die Morgendämmerung|+en|świt; brzask|In der {Morgendämmerung} singen die ersten Vögel.|🌅
+die Mehrheit|+en|większość|Die {Mehrheit} stimmte für den Vorschlag.|
+die Minderheit|+en|mniejszość|In der Region lebt eine deutsche {Minderheit}.|
+die Anzahl|-|liczba; ilość|Die {Anzahl} der Teilnehmer ist begrenzt.|
+der Anteil|+e|udział; część; odsetek|Der {Anteil} der Frauen liegt bei 40 Prozent.|🥧
+das Maß|+e|miara; wymiar|Der Meter ist ein {Maß} für die Länge.|📏
+bisher||dotychczas; do tej pory|{Bisher} hatten wir keine Probleme, hoffentlich bleibt das so.|
+demnächst||wkrótce; niebawem|Der Film kommt {demnächst} ins Kino.|
+kürzlich||niedawno; ostatnio|Ich habe {kürzlich} gelesen, dass Kaffee gesund ist.|
+allmählich||stopniowo; powoli; stopniowy|Es wird {allmählich} dunkel, gehen wir nach Hause.|
+vorübergehend||tymczasowy; przejściowy; chwilowo; tymczasowo|Der Aufzug ist {vorübergehend} außer Betrieb.|
+dauerhaft||trwały; stały; trwale; na stałe|Wir suchen eine {dauerhafte} Lösung, kein Provisorium.|
+gleichzeitig||równocześnie; jednocześnie; jednoczesny|Ich kann nicht {gleichzeitig} kochen und telefonieren.|
+mittlerweile||tymczasem; w międzyczasie; już|Früher hasste er Oliven, {mittlerweile} liebt er sie.|
+gelegentlich||od czasu do czasu; sporadyczny; okazjonalnie|Ich rauche nicht regelmäßig, nur {gelegentlich}.|
+jahrelang||latami; przez lata; wieloletni|Sie haben {jahrelang} nicht miteinander gesprochen.|
+nachträglich||późniejszy; z opóźnieniem; po fakcie|Alles Gute {nachträglich} zum Geburtstag!|
+ursprünglich||pierwotny; początkowo; pierwotnie|{Ursprünglich} wollte ich Arzt werden, dann wurde ich Lehrer.|
+zahlreich||liczny; licznie|{Zahlreiche} Gäste kamen zur Eröffnung.|
+ausreichend||wystarczający; dostateczny; wystarczająco|Haben wir {ausreichend} Getränke für alle?|
+zögern|r|wahać się; zwlekać; ociągać się|Er {zögerte} einen Moment und sprang dann.|
+verlängern|r|przedłużać; przedłużyć; wydłużyć|Ich muss meinen Ausweis {verlängern}.|
+stattfinden|fand statt, hat stattgefunden|odbywać się; odbyć się; mieć miejsce|Das Konzert hat im Freien {stattgefunden}.|
+vorziehen|zog vor, hat vorgezogen|woleć; preferować; przesunąć na wcześniej|Ich würde eine Reise ans Meer {vorziehen}.|
+abwarten|r+ab|odczekać; przeczekać; poczekać|Wir müssen das Ergebnis erst {abwarten}.|
+andauern|r+an|trwać; utrzymywać się|Die Gespräche {dauern} noch an.|
+# wyglad
+die Erscheinung|+en|zjawisko; wygląd; zjawa|Mit ihrer eleganten {Erscheinung} beeindruckte sie alle.|
+die Gestalt|+en|postać; kształt; sylwetka|Im Nebel sah ich eine dunkle {Gestalt}.|
+der Umriss|+e|zarys; kontur|Im Dunkeln erkannte ich nur die {Umrisse} des Hauses.|
+die Oberfläche|+n|powierzchnia|Die {Oberfläche} des Sees war spiegelglatt.|
+der Streifen|=|pasek; pas|Das Zebra hat schwarz-weiße {Streifen}.|🦓
+die Ähnlichkeit|+en|podobieństwo|Die {Ähnlichkeit} zwischen Mutter und Tochter ist verblüffend.|
+die Sommersprosse|+n|pieg|Im Sommer bekommt sie {Sommersprossen} auf der Nase.|
+der Pony|+s|grzywka|Der Friseur schneidet mir den {Pony}.|
+auffallen|fiel auf, ist aufgefallen|rzucać się w oczy; zwracać uwagę; rzucić się w oczy|Mit ihren roten Haaren ist sie überall {aufgefallen}.|
+glänzen|r|błyszczeć; lśnić; połyskiwać|Nach dem Polieren {glänzt} das Silber wieder.|✨
+leuchten|r|świecić; świecić się; lśnić|Die Sterne {leuchten} am Himmel.|🌟
+funkeln|r|skrzyć się; błyszczeć; migotać|Der Diamant {funkelt} im Licht.|💎
+unterscheiden|unterschied, hat unterschieden|rozróżniać; odróżniać; rozróżnić; odróżnić|Die Zwillinge kann ich nicht {unterscheiden}.|
+wirken|r|sprawiać wrażenie; działać; wydawać się|Die Tablette {wirkt} nach einer halben Stunde.|
+violett||fioletowy|Auberginen sind außen {violett}.|🍆
+golden||złoty|Der Ring ist {golden} und sehr wertvoll.|
+silbern||srebrny|Zur {silbernen} Hochzeit gab es ein großes Fest.|🥈
+farblos||bezbarwny; nijaki|Wasser ist {farblos} und geruchlos.|
+prächtig||okazały; wspaniały; przepyszny|Der König wohnt in einem {prächtigen} Palast.|
+anmutig||pełen wdzięku; wdzięczny; z gracją|Die Ballerina bewegt sich {anmutig}.|🩰
+gepflegt||zadbany; wypielęgnowany|Der {gepflegte} Rasen sieht aus wie ein Teppich.|
+ungepflegt||zaniedbany; niechlujny|Mit fettigen Haaren wirkt er {ungepflegt}.|
+mollig||pulchny; puszysty; przy kości|Meine {mollige} Tante liebt Torten.|
+hager||wychudzony; chudy; kościsty|Nach der Krankheit war er blass und {hager}.|
+gebräunt||opalony|Nach dem Urlaub sind alle schön {gebräunt}.|
+verblasst||wyblakły; wypłowiały|Die Farben auf dem alten Foto sind {verblasst}.|
+rau||szorstki; surowy; chropowaty|Von der Gartenarbeit sind meine Hände ganz {rau}.|
+schief||krzywy; krzywo; pochyły|Der Turm von Pisa ist {schief}.|
+senkrecht||pionowy; pionowo|Ein Aufzug fährt {senkrecht}.|↕️
+waagerecht||poziomy; poziomo|Der Horizont verläuft {waagerecht}.|↔️
+zerbrechlich||kruchy; łatwo tłukący się; delikatny|Vorsicht mit der Vase, sie ist {zerbrechlich}!|🏺
+robust||wytrzymały; solidny; odporny|Arbeitsschuhe müssen {robust} sein.|
+locker||luźny; swobodny; luźno|Die Schraube ist {locker} und muss festgezogen werden.|
+gewaltig||potężny; ogromny; gwałtowny|Ein {gewaltiger} Sturm zog über das Land.|
+einzigartig||wyjątkowy; niepowtarzalny; jedyny w swoim rodzaju|Jede Schneeflocke ist {einzigartig}.|❄️
+# wolny
+die Unterhaltung|+en|rozrywka; rozmowa|Zur {Unterhaltung} der Gäste spielte eine Band.|
+die Vorstellung|+en|przedstawienie; wyobrażenie; seans|Die {Vorstellung} im Theater beginnt um acht.|🎭
+die Handlung|+en|akcja; fabuła; czyn|Die {Handlung} des Romans spielt in Wien.|
+der Darsteller|=|odtwórca; aktor; wykonawca|Der {Darsteller} des Hamlet war großartig.|
+der Regisseur|+e|reżyser|Der {Regisseur} ruft: „Kamera läuft!“|🎬
+das Drehbuch|Drehbücher|scenariusz|Für das beste {Drehbuch} bekam sie einen Oscar.|
+der Komponist|+en|kompozytor|Beethoven war ein großer {Komponist}.|🎼
+der Dirigent|+en|dyrygent|Der {Dirigent} hebt den Taktstock.|
+der Bildhauer|=|rzeźbiarz|Der {Bildhauer} arbeitet mit Marmor.|
+die Skulptur|+en|rzeźba|Im Park steht eine {Skulptur} aus Bronze.|🗿
+das Werk|+e|dzieło; zakład|„Faust“ ist Goethes berühmtestes {Werk}.|
+die Aufführung|+en|przedstawienie; wystawienie; wykonanie|Nach der {Aufführung} gab es stehenden Applaus.|
+der Beifall|-|brawa; oklaski; aplauz|Nach dem Solo gab es lauten {Beifall}.|👏
+die Zugabe|+n|bis|Das Publikum rief: „{Zugabe}!“|
+das Turnier|+e|turniej|Beim {Turnier} spielen acht Mannschaften.|🏆
+die Niederlage|+n|porażka; klęska|Nach der {Niederlage} waren die Fans enttäuscht.|
+der Sieg|+e|zwycięstwo|Die Fans feiern den {Sieg} ihrer Mannschaft.|✌️
+die Meisterschaft|+en|mistrzostwo; mistrzostwa|Bayern München hat wieder die {Meisterschaft} gewonnen.|🏆
+der Rekord|+e|rekord|Der Läufer hat den {Rekord} gebrochen.|
+die Ausdauer|-|wytrzymałość; wytrwałość|Für einen Marathon braucht man {Ausdauer}.|
+das Rätsel|=|zagadka; łamigłówka|Die Sphinx gab den Reisenden ein {Rätsel} auf.|🧩
+die Schaukel|+n|huśtawka|Das Kind sitzt auf der {Schaukel}.|
+das Lagerfeuer|=|ognisko|Am {Lagerfeuer} grillen wir Würstchen.|🔥
+der Drachen|=|latawiec|Im Herbst lassen wir {Drachen} steigen.|🪁
+die Seifenblase|+n|bańka mydlana|Die {Seifenblase} ist geplatzt.|🫧
+die Sammlung|+en|kolekcja; zbiór; zbiórka|Seine {Sammlung} umfasst tausend Briefmarken.|
+das Erlebnis|+se|przeżycie; doświadczenie|Der Sprung mit dem Fallschirm war ein tolles {Erlebnis}.|
+aufführen|r+auf|wystawiać; wykonywać; wystawić|Die Theatergruppe {führt} ein Stück von Brecht auf.|
+komponieren|r|komponować; skomponować|Mozart hat schon als Kind {komponiert}.|
+besiegen|r|pokonać; zwyciężyć; pokonywać|David hat Goliath {besiegt}.|
+sich amüsieren|r|dobrze się bawić; bawić się|Auf der Party haben wir uns köstlich {amüsiert}.|
+schaukeln|r|huśtać się; kołysać się|Die Kinder {schaukeln} auf dem Spielplatz.|
+tauchen|r|nurkować|Im Roten Meer kann man wunderbar {tauchen}.|🤿
+vorlesen|las vor, hat vorgelesen|czytać na głos; czytać komuś; przeczytać na głos|Papa hat uns jeden Abend ein Märchen {vorgelesen}.|
+faulenzen|r|leniuchować; próżnować|Im Urlaub will ich nur am Strand liegen und {faulenzen}.|🏖️
+sehenswert||wart obejrzenia; godny zobaczenia|Die Altstadt ist wirklich {sehenswert}.|
+anspruchsvoll||wymagający; ambitny|Schach ist ein {anspruchsvolles} Spiel.|♟️
+unvergesslich||niezapomniany|Die Reise nach Island war {unvergesslich}.|
+sportlich||wysportowany; sportowy; sportowo|Sie ist {sportlich} und geht täglich joggen.|
+# technologia
+das Netzwerk|+e|sieć; siatka kontaktów|Beruflich ist ein gutes {Netzwerk} wichtig.|🌐
+die Entwicklung|+en|rozwój; opracowanie|Die {Entwicklung} des Impfstoffs dauerte ein Jahr.|
+der Datenschutz|-|ochrona danych|Aus Gründen des {Datenschutzes} geben wir keine Auskunft.|🔒
+der Anhang|Anhänge|załącznik|Den Vertrag finden Sie im {Anhang} dieser E-Mail.|📎
+der Ordner|=|folder; segregator|Die Rechnungen sind im blauen {Ordner}.|📂
+die Verbindung|+en|połączenie; związek|Die {Verbindung} wurde unterbrochen, rufen Sie noch mal an.|📶
+der Nutzer|=|użytkownik|Die App hat eine Million {Nutzer}.|
+die Anwendung|+en|aplikacja; zastosowanie|Die {Anwendung} der Creme ist ganz einfach.|
+die Gebrauchsanweisung|+en|instrukcja obsługi; instrukcja użycia|Lies zuerst die {Gebrauchsanweisung}!|
+die Schlagzeile|+n|nagłówek|Der Skandal sorgte für {Schlagzeilen}.|🗞️
+der Sender|=|stacja; nadajnik; kanał|Auf welchem {Sender} läuft das Spiel?|📡
+das Abonnement|+s|abonament; prenumerata|Ich habe mein {Abonnement} der Zeitung gekündigt.|
+der Zuhörer|=|słuchacz|Der Vortrag begeisterte die {Zuhörer}.|
+die Presse|+n|prasa|Der Minister sprach mit der {Presse}.|
+die Maschine|+n|maszyna|Die {Maschine} füllt tausend Flaschen pro Stunde ab.|
+die Künstliche Intelligenz|-|sztuczna inteligencja|ChatGPT basiert auf {Künstlicher Intelligenz}.|🤖
+entwickeln|r|rozwijać; opracowywać; opracować; rozwinąć|Forscher haben einen neuen Impfstoff {entwickelt}.|
+übertragen|übertrug, hat übertragen|transmitować; przenosić; przekazywać|Das Spiel wird live im Fernsehen {übertragen}.|📡
+aktualisieren|r|aktualizować; zaktualizować|Sie sollten Ihre Software regelmäßig {aktualisieren}.|🔄
+abstürzen|rs+ab|zawiesić się; rozbić się; runąć|Mitten in der Arbeit ist mein Computer {abgestürzt}.|
+verbinden|verband, hat verbunden|łączyć; połączyć; opatrzyć|Die Brücke {verbindet} die beiden Stadtteile.|🔗
+ersetzen|r|zastępować; zastąpić; wymieniać|Roboter werden viele Arbeiter {ersetzen}.|
+herausfinden|fand heraus, hat herausgefunden|dowiedzieć się; odkryć; ustalić|Die Polizei hat die Wahrheit {herausgefunden}.|
+berichten|r|relacjonować; donosić; zdawać relację|Alle Zeitungen {berichten} über den Skandal.|
+abonnieren|r|prenumerować; subskrybować; zasubskrybować|Meine Eltern haben eine Tageszeitung {abonniert}.|
+drahtlos||bezprzewodowy; bezprzewodowo|Die Kopfhörer sind {drahtlos} mit dem Handy verbunden.|🛜
+benutzerfreundlich||przyjazny dla użytkownika; łatwy w obsłudze|Die App ist so {benutzerfreundlich}, dass auch Opa sie versteht.|
+veraltet||przestarzały|Disketten sind heute völlig {veraltet}.|💾
+fortschrittlich||postępowy; nowoczesny; zaawansowany|Skandinavien hat ein {fortschrittliches} Schulsystem.|
+# spoleczenstwo
+die Demokratie|+n|demokracja|In einer {Demokratie} wählt das Volk die Regierung.|🗳️
+die Partei|+en|partia; strona|Welche {Partei} wirst du wählen?|
+der Abgeordnete|+n|poseł; deputowany|Die {Abgeordneten} stimmen über das Gesetz ab.|
+die Opposition|+en|opozycja|Die {Opposition} kritisiert die Regierung.|
+die Verfassung|+en|konstytucja; stan; kondycja|Die Grundrechte stehen in der {Verfassung}.|📜
+das Volk|Völker|naród; lud|Der König wurde von seinem {Volk} geliebt.|
+die Staatsangehörigkeit|+en|obywatelstwo; przynależność państwowa|Sie hat die polnische und die deutsche {Staatsangehörigkeit}.|
+die Einwanderung|+en|imigracja|Kanada fördert die {Einwanderung} von Fachkräften.|
+die Gerechtigkeit|-|sprawiedliwość|Die Angehörigen des Opfers fordern {Gerechtigkeit}.|⚖️
+die Gleichberechtigung|-|równouprawnienie|Frauen kämpften lange für die {Gleichberechtigung}.|
+das Vorurteil|+e|uprzedzenie|Reisen hilft, {Vorurteile} abzubauen.|
+die Menschenwürde|-|godność człowieka; godność ludzka|Die {Menschenwürde} ist unantastbar.|
+das Verbrechen|=|zbrodnia; przestępstwo|Mord ist ein schweres {Verbrechen}.|
+der Täter|=|sprawca|Die Polizei hat den {Täter} gefasst.|
+der Mord|+e|morderstwo|Der Kommissar klärt den {Mord} auf.|🔪
+der Verdacht|+e|podejrzenie|Der {Verdacht} fiel sofort auf den Gärtner.|🕵️
+der Beweis|+e|dowód|Ohne {Beweise} kann man niemanden verurteilen.|
+das Urteil|+e|wyrok; osąd; opinia|Der Richter verkündet das {Urteil}.|👨‍⚖️
+der Anspruch|Ansprüche|prawo; roszczenie; wymaganie|Sie haben {Anspruch} auf dreißig Tage Urlaub.|
+die Spende|+n|darowizna; datek|Die Organisation lebt von {Spenden}.|
+der Ehrenamtliche|+n|wolontariusz|Im Tierheim helfen viele {Ehrenamtliche}.|
+der Aberglaube|-|przesąd; zabobon|Angst vor Freitag dem 13. ist {Aberglaube}.|🐈‍⬛
+das Gebet|+e|modlitwa|Vor dem Essen spricht er ein {Gebet}.|🙏
+die Sünde|+n|grzech|Der Priester vergab ihm seine {Sünden}.|
+der Brauch|Bräuche|zwyczaj; obyczaj|Ostereier zu bemalen ist ein alter {Brauch}.|
+beschließen|beschloss, hat beschlossen|postanawiać; uchwalać; postanowić; uchwalić|Das Parlament hat ein neues Gesetz {beschlossen}.|
+fordern|r|żądać; domagać się; wymagać; zażądać|Die Demonstranten {fordern} den Rücktritt des Ministers.|
+unterstützen|r|wspierać; wesprzeć; popierać|Meine Eltern haben mich immer {unterstützt}.|🤝
+verurteilen|r|skazywać; potępiać; skazać; potępić|Der Mörder wurde zu lebenslanger Haft {verurteilt}.|
+verdächtigen|r|podejrzewać|Man hat ihn zu Unrecht des Diebstahls {verdächtigt}.|
+gestehen|gestand, hat gestanden|przyznawać się; wyznać; przyznać się|Nach stundenlangem Verhör hat er die Tat {gestanden}.|
+ermorden|r|zamordować; mordować|Julius Cäsar wurde im Senat {ermordet}.|
+spenden|r|darować; ofiarować; przekazywać; oddawać|Er {spendet} regelmäßig Blut.|🩸
+beten|r|modlić się; pomodlić się|In der Kirche {beten} die Gläubigen.|🛐
+auswandern|rs+aus|emigrować; wyemigrować|Im 19. Jahrhundert sind viele Deutsche nach Amerika {ausgewandert}.|
+benachteiligen|r|dyskryminować; stawiać w gorszej sytuacji; krzywdzić|Niemand darf wegen seiner Herkunft {benachteiligt} werden.|
+gerecht||sprawiedliwy; sprawiedliwie|Alle bekommen gleich viel, das ist {gerecht}.|
+strafbar||karalny|Diebstahl ist {strafbar}.|
+gesetzlich||ustawowy; prawny; ustawowo; prawnie|Der 1. Mai ist ein {gesetzlicher} Feiertag.|
+unschuldig||niewinny; niewinnie|Er saß zehn Jahre {unschuldig} im Gefängnis.|😇
+einheimisch||miejscowy; rodzimy; tutejszy|Die {einheimische} Bevölkerung lebt vom Tourismus.|
+# codziennosc
+die Mühe|+n|trud; wysiłek|Vielen Dank für Ihre {Mühe}!|
+das Hindernis|+se|przeszkoda|Das Pferd springt über das {Hindernis}.|🚧
+die Lücke|+n|luka; przerwa|Zwischen ihren Zähnen ist eine kleine {Lücke}.|
+der Gegenstand|Gegenstände|przedmiot|Messer sind gefährliche {Gegenstände}.|
+das Zeug|-|rzeczy; graty|Räum dein {Zeug} vom Tisch!|
+der Haken|=|haczyk; hak|Häng deine Jacke an den {Haken}!|🪝
+die Schnur|Schnüre|sznur; sznurek|Das Paket ist mit einer {Schnur} zugebunden.|
+das Seil|+e|lina|Der Akrobat balanciert auf dem {Seil}.|
+das Bedürfnis|+se|potrzeba|Schlaf ist ein menschliches {Bedürfnis}.|
+der Ärger|-|złość; kłopoty; nieprzyjemności|Wenn du zu spät kommst, gibt es {Ärger} mit dem Chef.|
+die Ausrede|+n|wymówka|Er hat immer eine {Ausrede}, warum er nicht helfen kann.|
+die Ablenkung|+en|rozproszenie; rozrywka; odwrócenie uwagi|Ohne {Ablenkung} durch das Handy lernt man schneller.|
+die Maßnahme|+n|środek; działanie; krok|Die Regierung ergreift {Maßnahmen} gegen die Krise.|
+die Bedingung|+en|warunek|Ich komme mit, aber unter einer {Bedingung}!|
+verwenden|r|używać; stosować; użyć; zastosować|Für dieses Rezept {verwenden} wir nur frische Eier.|
+erhalten|erhielt, hat erhalten|otrzymywać; otrzymać; dostać; zachować|Haben Sie meine E-Mail {erhalten}?|
+behalten|behielt, hat behalten|zatrzymać; zachować; zatrzymywać|Den Rest können Sie {behalten}.|
+anbieten|bot an, hat angeboten|oferować; proponować; zaproponować; zaoferować|Darf ich Ihnen etwas zu trinken {anbieten}?|
+aufgeben|gab auf, hat aufgegeben|poddać się; poddawać się; zrezygnować; nadać|Du darfst jetzt nicht {aufgeben}!|🏳️
+verzichten|r|rezygnować; zrezygnować; wyrzec się|In der Fastenzeit {verzichte} ich auf Schokolade.|
+vermitteln|r|pośredniczyć; przekazywać|Die Agentur {vermittelt} Au-pairs nach England.|
+erreichen|r|osiągać; docierać; osiągnąć; dotrzeć|Wir haben den Gipfel endlich {erreicht}.|
+gelingen|gelang, ist gelungen|udawać się; powieść się; udać się|Der Kuchen ist dir gut {gelungen}!|
+verhindern|r|zapobiegać; zapobiec; uniemożliwić|Der Fahrer konnte den Unfall nicht {verhindern}.|
+abhängen|hing ab, hat abgehangen|zależeć|Alles {hängt} vom Wetter ab.|
+stören|r|przeszkadzać; przeszkodzić; zakłócać|Bitte nicht {stören}!|📵
+sich verhalten|verhielt, hat verhalten|zachowywać się; zachować się|Bei Feueralarm muss man sich ruhig {verhalten}.|
+stolpern|rs|potykać się; potknąć się|Sie ist über die Teppichkante {gestolpert}.|
+ausrutschen|rs+aus|poślizgnąć się; pośliznąć się|Er ist auf der Bananenschale {ausgerutscht}.|🍌
+verbrennen|verbrannte, hat verbrannt|spalić; oparzyć; palić; spalać|Sie hat alle alten Briefe {verbrannt}.|🔥
+wickeln|r|owijać; przewijać; owinąć; przewinąć|Das Baby muss {gewickelt} werden.|👶
+verteilen|r|rozdzielać; rozdawać; rozdzielić; rozdać|Der Nikolaus {verteilt} Geschenke an die Kinder.|🎅
+falten|r|składać; fałdować; złożyć|Aus Papier kann man einen Kranich {falten}.|
+sich irren|r|mylić się; pomylić się|Da muss ich mich wohl {geirrt} haben.|
+sich verlassen|verließ, hat verlassen|polegać; liczyć na|Auf meine beste Freundin kann ich mich immer {verlassen}.|
+verlassen|verließ, hat verlassen|opuszczać; porzucić; opuścić|Um acht Uhr habe ich das Haus {verlassen}.|
+umständlich||zawiły; skomplikowany; kłopotliwy|Warum so {umständlich}? Es geht auch einfacher!|
+überflüssig||zbędny; niepotrzebny; zbyteczny|Streich alle {überflüssigen} Wörter aus dem Text.|
+verfügbar||dostępny; do dyspozycji|Das Produkt ist zurzeit nicht {verfügbar}.|
+lästig||uciążliwy; dokuczliwy|Diese {lästigen} Fliegen machen mich verrückt!|
+sorgfältig||staranny; dokładny; starannie|Sie prüft {sorgfältig} jede einzelne Zahl.|
+# komunikacja
+die Absicht|+en|zamiar; intencja|Das war keine böse {Absicht}, es tut mir leid.|
+die Ansicht|+en|pogląd; opinia; widok|Ich bin der {Ansicht}, dass wir warten sollten.|
+der Standpunkt|+e|stanowisko; punkt widzenia|Von seinem {Standpunkt} aus hat er recht.|
+das Argument|+e|argument|Dein {Argument} überzeugt mich nicht.|
+die Behauptung|+en|twierdzenie|Können Sie diese {Behauptung} beweisen?|
+die Auseinandersetzung|+en|spór; sprzeczka; konflikt|Nach einer heftigen {Auseinandersetzung} ging er.|
+der Kompromiss|+e|kompromis|Am Ende fanden beide Seiten einen {Kompromiss}.|🤝
+die Kritik|+en|krytyka; recenzja|Er kann keine {Kritik} vertragen.|
+das Lob|+e|pochwała|Für die gute Note bekam sie viel {Lob}.|👏
+das Kompliment|+e|komplement|Er machte ihr ein {Kompliment} über ihr Kleid.|
+der Vorwurf|Vorwürfe|zarzut; wyrzut|Mach dir keine {Vorwürfe}, es war nicht deine Schuld.|
+der Hinweis|+e|wskazówka; informacja|Die Polizei bekam einen wichtigen {Hinweis}.|
+die Auskunft|Auskünfte|informacja|Am Schalter bekommen Sie {Auskunft} über die Abfahrtszeiten.|ℹ️
+die Andeutung|+en|aluzja; sugestia|Er sagte nichts Konkretes, machte nur {Andeutungen}.|
+die Zusammenfassung|+en|streszczenie; podsumowanie|Am Ende des Kapitels steht eine {Zusammenfassung}.|
+das Thema|Themen|temat|Das {Thema} des Vortrags ist Klimawandel.|
+der Vortrag|Vorträge|referat; wykład; prelekcja|Der Professor hält einen {Vortrag} über Goethe.|🧑‍🏫
+die Annahme|+n|przypuszczenie; założenie; przyjęcie|Deine {Annahme} war falsch, er ist gar nicht verheiratet.|
+der Widerspruch|Widersprüche|sprzeczność; sprzeciw|Seine Aussagen stehen im {Widerspruch} zueinander.|
+die Vernunft|-|rozum; rozsądek|Nimm doch {Vernunft} an und fahr nicht betrunken!|
+die Vorstellungskraft|-|wyobraźnia|Kinder haben eine lebhafte {Vorstellungskraft}.|
+das Verständnis|-|zrozumienie; wyrozumiałość|Vielen Dank für Ihr {Verständnis}!|
+erwähnen|r|wspominać; wzmiankować; wspomnieć|Er hat mit keinem Wort {erwähnt}, dass er verheiratet ist.|
+feststellen|r+fest|stwierdzać; ustalać; stwierdzić; ustalić|Zu Hause habe ich {festgestellt}, dass mein Schlüssel fehlt.|
+widersprechen|widersprach, hat widersprochen|sprzeciwiać się; zaprzeczać; sprzeciwić się|Da muss ich dir leider {widersprechen}.|
+kritisieren|r|krytykować; skrytykować|Er {kritisiert} mich ständig, nie ist er zufrieden.|
+loben|r|chwalić; pochwalić|Die Lehrerin hat ihn für den Aufsatz {gelobt}.|🌟
+auffordern|r+auf|wzywać; prosić; wezwać|Die Polizei hat ihn {aufgefordert}, den Platz zu verlassen.|
+flüstern|r|szeptać; szepnąć|Im Kino darf man nur {flüstern}.|🤫
+schreien|schrie, hat geschrien|krzyczeć; wrzeszczeć; krzyknąć|Als sie die Spinne sah, hat sie laut {geschrien}.|😱
+plaudern|r|gawędzić; pogawędzić; gadać|Bei Kaffee und Kuchen {plaudern} die Freundinnen.|☕
+unterbrechen|unterbrach, hat unterbrochen|przerywać; przerwać|Bitte {unterbrechen} Sie mich nicht!|✋
+zugeben|gab zu, hat zugegeben|przyznawać; przyznać; przyznać się|Er hat seinen Fehler endlich {zugegeben}.|
+leugnen|r|zaprzeczać; wypierać się; zaprzeczyć|Der Angeklagte {leugnet} die Tat.|
+beeinflussen|r|wpływać; wpłynąć; oddziaływać|Werbung {beeinflusst} unser Kaufverhalten.|
+sich vorstellen|r+vor|wyobrażać sobie; przedstawiać się; wyobrazić sobie; przedstawić się|Kannst du dir ein Leben ohne Internet {vorstellen}?|
+berücksichtigen|r|uwzględniać; brać pod uwagę; uwzględnić|Bei der Planung müssen wir auch die Kosten {berücksichtigen}.|
+abraten|riet ab, hat abgeraten|odradzać; odradzić|Der Arzt hat mir von der Operation {abgeraten}.|
+verraten|verriet, hat verraten|zdradzać; zdradzić; wyjawić|Ich {verrate} dir ein Geheimnis.|🤐
+anscheinend||najwyraźniej; widocznie; podobno|Er geht nicht ans Telefon, {anscheinend} ist er nicht zu Hause.|
+offensichtlich||oczywisty; najwyraźniej; w oczywisty sposób|Das ist ein {offensichtlicher} Fehler, das sieht doch jeder.|
+angeblich||rzekomo; rzekomy; podobno|Er ist {angeblich} krank, aber ich habe ihn im Kino gesehen.|
+selbstverständlich||oczywisty; oczywiście|Natürlich helfe ich dir, das ist doch {selbstverständlich}!|
+tatsächlich||rzeczywiście; faktycznie; rzeczywisty|Ich dachte, er scherzt, aber er hat {tatsächlich} gekündigt.|
+vernünftig||rozsądny; rozsądnie|Sei {vernünftig} und geh zum Arzt!|
+glaubwürdig||wiarygodny; wiarygodnie|Der Zeuge wirkte ehrlich und {glaubwürdig}.|
+umstritten||kontrowersyjny; sporny|Das neue Gesetz ist sehr {umstritten}.|
+dennoch||mimo to; jednak; niemniej jednak|Er war krank, {dennoch} ging er zur Arbeit.|
+allerdings||jednakże; jednak; wprawdzie|Das Hotel ist schön, {allerdings} ziemlich teuer.|
+beziehungsweise||względnie; lub też; a|Die Kinder sind acht {beziehungsweise} zehn Jahre alt.|
+hingegen||natomiast; zaś|Ich liebe Katzen, mein Mann {hingegen} mag nur Hunde.|
+folglich||w konsekwencji; zatem; a więc|Er hat nicht gelernt, {folglich} ist er durchgefallen.|
+# zwroty
+eine Entscheidung treffen||podjąć decyzję; podejmować decyzję|Wir müssen heute noch eine Entscheidung {treffen}.|
+Bescheid wissen||być poinformowanym; wiedzieć; orientować się|Du musst mir nichts erklären, ich weiß {Bescheid}.|
+Schwein haben||mieć szczęście; mieć farta|Da hast du aber {Schwein} gehabt, das hätte schiefgehen können!|🐷
+die Nase voll haben||mieć dość; mieć po dziurki w nosie; mieć serdecznie dość|Mir reicht's! Ich habe die {Nase} voll!|😤
+ins Fettnäpfchen treten||popełnić gafę; palnąć gafę; strzelić gafę|Mit der Frage nach ihrem Alter bin ich ins {Fettnäpfchen} getreten.|
+jemandem auf die Nerven gehen||działać komuś na nerwy; grać komuś na nerwach|Hör auf zu singen, du gehst mir auf die {Nerven}!|
+unter vier Augen||w cztery oczy|Kann ich Sie kurz unter vier {Augen} sprechen?|👀
+den Faden verlieren||stracić wątek; zgubić wątek|Entschuldigung, wo war ich? Ich habe den {Faden} verloren.|🧵
+auf dem Laufenden sein||być na bieżąco|Ich lese täglich Zeitung, um auf dem {Laufenden} zu sein.|
+in Frage kommen||wchodzić w grę; wchodzić w rachubę|Mitten in der Nacht allein trampen? Das kommt nicht in {Frage}!|
+zur Verfügung stehen||być do dyspozycji; być dostępnym|Für Fragen stehe ich Ihnen gern zur {Verfügung}.|
+sich Mühe geben||starać się; postarać się; dokładać starań|Gib dir {Mühe}, dann schaffst du es!|
+im Stich lassen||zostawić na lodzie; zostawić w potrzebie; zawieść|Echte Freunde lassen dich nie im {Stich}.|
+Lampenfieber haben||mieć tremę|Vor jedem Auftritt hat die Sängerin {Lampenfieber}.|🎤
+einen Kater haben||mieć kaca|Nach der langen Partynacht hat er einen {Kater}.|🐱
+von Zeit zu Zeit||od czasu do czasu|Wir telefonieren nicht oft, nur von {Zeit} zu Zeit.|
+aus Versehen||przez przypadek; niechcący; przez pomyłkę|Entschuldigung, ich habe aus {Versehen} deine Tasse genommen.|
+im Voraus||z góry; zawczasu|Die Miete muss man im {Voraus} bezahlen.|
+etwas auf die lange Bank schieben||odkładać coś na później; odwlekać coś|Ruf heute beim Zahnarzt an und schieb es nicht auf die lange {Bank}!|
+die Zeit totschlagen||zabijać czas; zabić czas|Im Wartezimmer schlage ich die Zeit mit dem Handy {tot}.|
+Abschied nehmen||pożegnać się; żegnać się|Am Bahnhof mussten wir {Abschied} nehmen.|
+ein Auge zudrücken||przymknąć oko; przymykać oko|Der Polizist hat noch mal ein {Auge} zugedrückt.|😉
+Wert legen auf||przykładać wagę do; przywiązywać wagę do|Er legt großen {Wert} auf Pünktlichkeit.|
+in Kauf nehmen||godzić się na; pogodzić się z|Für die Traumwohnung nehme ich den langen Arbeitsweg in {Kauf}.|

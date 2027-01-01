@@ -1,0 +1,8 @@
+{
+  "name": "Wortgarten", "short_name": "Wortgarten", "description": "Niemieckie słówka od A1 do C2", "lang": "pl",
+  "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FAF1E6", "theme_color": "#FAF1E6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

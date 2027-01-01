@@ -1,0 +1,175 @@
+# codziennosc
+der Alltag|-|codzienność; dzień powszedni|Nach dem Urlaub beginnt wieder der {Alltag}.|
+die Gewohnheit|+en|przyzwyczajenie; nawyk|Rauchen ist eine schlechte {Gewohnheit}.|
+der Lärm|-|hałas|Bei diesem {Lärm} kann ich nicht schlafen.|📢
+die Hilfe|+n|pomoc|Ohne deine {Hilfe} hätte ich das nie geschafft.|🆘
+das Ding|+e|rzecz|Was ist das für ein komisches {Ding}?|
+die Sache|+n|rzecz; sprawa|Pack deine {Sachen}, wir fahren!|
+das Werkzeug|+e|narzędzie|Ohne {Werkzeug} kann ich das nicht reparieren.|🛠️
+das Feuerzeug|+e|zapalniczka|Hast du mal ein {Feuerzeug} für die Kerze?|
+das Taschentuch|Taschentücher|chusteczka; chusteczka do nosa|Meine Nase läuft, hast du ein {Taschentuch}?|🤧
+die Zahnbürste|+n|szczoteczka do zębów|Im Hotel merkte ich, dass ich meine {Zahnbürste} vergessen hatte.|🪥
+der Kamm|Kämme|grzebień|Mit dem {Kamm} kämmt sie sich die Haare.|
+die Tüte|+n|torebka; reklamówka; siatka|Brauchen Sie eine {Tüte} für den Einkauf?|🛍️
+die Schachtel|+n|pudełko; paczka|In der {Schachtel} sind noch drei Pralinen.|
+die Dose|+n|puszka|Zum Öffnen der {Dose} braucht man einen Öffner.|🥫
+das Loch|Löcher|dziura|In meiner Hose ist ein {Loch}.|🕳️
+der Fleck|+e|plama|Der {Fleck} auf der Bluse geht nicht mehr raus.|
+das Geräusch|+e|dźwięk; odgłos; szmer|Nachts hörte sie ein seltsames {Geräusch}.|
+der Traum|Träume|sen; marzenie|Heute Nacht hatte ich einen seltsamen {Traum}.|💭
+das Glück|-|szczęście|Ein Kleeblatt bringt {Glück}.|🍀
+das Pech|-|pech|So ein {Pech}, der Bus ist gerade weg!|🐈‍⬛
+die Gefahr|+en|niebezpieczeństwo; zagrożenie|Der Patient ist außer {Gefahr}.|⚠️
+die Sicherheit|+en|bezpieczeństwo; pewność|Zu Ihrer {Sicherheit} bitte anschnallen!|
+das Ergebnis|+se|wynik; rezultat|Die {Ergebnisse} der Prüfung kommen nächste Woche.|
+die Entscheidung|+en|decyzja|Wir müssen heute eine {Entscheidung} treffen.|
+die Gelegenheit|+en|okazja; sposobność|Bei nächster {Gelegenheit} besuche ich dich.|
+die Lösung|+en|rozwiązanie; roztwór|Für jedes Problem gibt es eine {Lösung}.|
+benötigen|r|potrzebować|Für das Visum {benötigen} Sie ein Foto.|
+vorhaben|hatte vor, hat vorgehabt|planować; zamierzać|Kannst du morgen kommen, oder {hast} du schon etwas vor?|
+sich gewöhnen|r|przyzwyczaić się; przyzwyczajać się|An das frühe Aufstehen habe ich mich {gewöhnt}.|
+sich kümmern|r|troszczyć się; opiekować się; zajmować się; zatroszczyć się|Wer {kümmert} sich im Urlaub um deine Katze?|
+schaffen|r|dawać radę; dać radę; zdołać; podołać|Keine Angst, du {schaffst} das schon!|
+versuchen|r|próbować; spróbować; usiłować|Ich habe {versucht}, dich anzurufen.|
+passieren|rs|zdarzyć się; stać się; wydarzyć się; zdarzać się|Was ist denn hier {passiert}?|
+vorbeikommen|kam vorbei, ist vorbeigekommen|wpadać; wpaść; zajrzeć|Kannst du heute Abend kurz bei mir {vorbeikommen}?|
+mitnehmen|nahm mit, hat mitgenommen|zabierać ze sobą; zabrać; wziąć ze sobą; zabrać ze sobą|Vergiss nicht, einen Schirm {mitzunehmen}.|
+mitbringen|brachte mit, hat mitgebracht|przynosić ze sobą; przynieść; przynieść ze sobą; przywieźć|Soll ich zur Party etwas zu trinken {mitbringen}?|
+wegwerfen|warf weg, hat weggeworfen|wyrzucać; wyrzucić|Die alten Zeitungen kannst du {wegwerfen}.|🚮
+verstecken|r|chować; ukrywać; schować; ukryć|Zu Ostern werden bunte Eier {versteckt}.|🙈
+drücken|r|naciskać; nacisnąć; przycisnąć; ściskać|Zum Öffnen bitte den Knopf {drücken}.|
+schieben|schob, hat geschoben|pchać; przesuwać; popchnąć|Das Fahrrad war kaputt, also musste ich es nach Hause {schieben}.|
+heben|hob, hat gehoben|podnosić; podnieść|Die Kiste ist zu schwer, ich kann sie nicht {heben}.|🏋️
+halten|hielt, hat gehalten|trzymać; zatrzymywać się; uważać|Kannst du kurz meine Tasche {halten}?|
+greifen|griff, hat gegriffen|chwytać; sięgać; złapać; sięgnąć|Das Baby {greift} nach allem, was glänzt.|
+fangen|fing, hat gefangen|łapać; złapać; schwytać|Die Katze hat eine Maus {gefangen}.|
+treten|trat, hat getreten|kopać; nadepnąć; stąpać; kopnąć|Au! Du hast mir auf den Fuß {getreten}.|
+schlagen|schlug, hat geschlagen|bić; uderzać; pobić; uderzyć|Man darf Kinder nicht {schlagen}.|👊
+klopfen|r|pukać; stukać; zapukać|Bitte vor dem Eintreten {klopfen}!|✊
+klingeln|r|dzwonić; zadzwonić|Mach bitte auf, es hat an der Tür {geklingelt}.|🔔
+riechen|roch, hat gerochen|pachnieć; wąchać; czuć|In der Küche hat es nach Kuchen {gerochen}.|👃
+träumen|r|śnić; marzyć|Heute Nacht habe ich von dir {geträumt}.|💤
+schweigen|schwieg, hat geschwiegen|milczeć|Alle redeten, nur er {schwieg}.|🤐
+brennen|brannte, hat gebrannt|palić się; płonąć; piec|Im Kamin {brennt} ein Feuer.|🔥
+rauchen|r|palić; dymić|Hier darf man nicht {rauchen}.|🚬
+rasieren|r|golić; ogolić|Er {rasiert} sich jeden Morgen.|🪒
+kämmen|r|czesać; uczesać|Sie hat sich die Haare {gekämmt}.|
+schminken|r|malować; robić makijaż; malować się|Für die Party hat sie sich {geschminkt}.|💄
+abtrocknen|r+ab|wycierać; osuszać; wytrzeć|Ich spüle, du kannst {abtrocknen}.|
+kleben|r|kleić; lepić się; przykleić; przyklejać|Sie {klebt} die Fotos ins Album.|
+beschädigen|r|uszkadzać; uszkodzić|Beim Umzug wurde der Schrank {beschädigt}.|
+zerstören|r|niszczyć; zniszczyć|Der Sturm hat viele Häuser {zerstört}.|
+retten|r|ratować; uratować|Der Arzt hat ihm das Leben {gerettet}.|🛟
+wecken|r|budzić; obudzić|{Weck} mich bitte um sieben Uhr!|⏰
+sich setzen|r|siadać; usiąść|Bitte {setzen} Sie sich!|
+liegen|lag, hat gelegen|leżeć|Wir haben den ganzen Tag am Strand {gelegen}.|
+verschwinden|verschwand, ist verschwunden|znikać; zniknąć|Meine Brille ist spurlos {verschwunden}.|🫥
+steigen|stieg, ist gestiegen|rosnąć; wzrastać; wspinać się; wzrosnąć|Die Preise sind wieder {gestiegen}.|📈
+sinken|sank, ist gesunken|spadać; tonąć; zatonąć; obniżać się|Die Titanic ist 1912 {gesunken}.|🚢
+gefährlich||niebezpieczny; niebezpiecznie|Ohne Helm zu fahren ist {gefährlich}.|⚠️
+vorsichtig||ostrożny; ostrożnie|Fahr {vorsichtig}, die Straßen sind glatt!|
+sicher||bezpieczny; pewny; pewnie; na pewno|Bist du {sicher}, dass du den Herd ausgemacht hast?|
+bequem||wygodny; wygodnie|In diesem Sessel sitzt man sehr {bequem}.|
+praktisch||praktyczny; praktycznie|Ein Rucksack ist auf Reisen sehr {praktisch}.|
+nützlich||użyteczny; przydatny|Das Taschenmesser ist klein, aber {nützlich}.|
+anstrengend||męczący; wyczerpujący|Die Wanderung war lang und {anstrengend}.|😮‍💨
+dringend||pilny; pilnie|Bitte rufen Sie zurück, es ist {dringend}!|
+nötig||potrzebny; konieczny|Eine Reservierung ist nicht {nötig}.|
+# komunikacja
+das Gespräch|+e|rozmowa|Der Chef möchte mit dir ein {Gespräch} führen.|💬
+die Bitte|+n|prośba|Ich habe eine {Bitte}: Könntest du leiser sprechen?|
+der Vorschlag|Vorschläge|propozycja|Ich habe einen {Vorschlag}: Gehen wir essen!|
+der Rat|-|rada|Ich brauche deinen {Rat}, was soll ich tun?|
+die Entschuldigung|+en|przeprosiny; usprawiedliwienie|Er brachte ihr als {Entschuldigung} Blumen mit.|
+die Erklärung|+en|wyjaśnienie; objaśnienie; oświadczenie|Für sein Verhalten gibt es keine {Erklärung}.|
+die Beschreibung|+en|opis|Nach der {Beschreibung} konnte die Polizei den Täter finden.|
+die Lüge|+n|kłamstwo|Das stimmt nicht, das ist eine {Lüge}!|🤥
+die Wahrheit|+en|prawda|Sag mir bitte die {Wahrheit}!|
+das Geheimnis|+se|tajemnica; sekret|Das ist ein {Geheimnis}, sag es niemandem!|🤫
+das Versprechen|=|obietnica|Er hat sein {Versprechen} nicht gehalten.|
+der Witz|+e|dowcip; żart; kawał|Er erzählt ständig {Witze}, aber niemand lacht.|
+das Missverständnis|+se|nieporozumienie|Das war keine Absicht, nur ein {Missverständnis}.|
+der Unterschied|+e|różnica|Was ist der {Unterschied} zwischen einem Hasen und einem Kaninchen?|
+der Vorteil|+e|zaleta; korzyść|Ein {Vorteil} der Wohnung ist die zentrale Lage.|➕
+der Nachteil|+e|wada; minus|Ein {Nachteil} der Wohnung ist der Lärm.|➖
+das Ziel|+e|cel; meta|Mein {Ziel} ist es, nächstes Jahr den Marathon zu laufen.|🎯
+der Zweck|+e|cel|Der {Zweck} heiligt die Mittel.|
+die Ursache|+n|przyczyna|Die {Ursache} des Brandes ist noch unbekannt.|
+die Folge|+n|skutek; następstwo; odcinek|Das Rauchen hat schlimme {Folgen} für die Gesundheit.|
+die Möglichkeit|+en|możliwość|Es gibt zwei {Möglichkeiten}: Bus oder Taxi.|
+der Zufall|Zufälle|przypadek; zbieg okoliczności|So ein {Zufall}, dass wir uns hier treffen!|
+der Eindruck|Eindrücke|wrażenie|Der erste {Eindruck} ist oft der wichtigste.|
+die Bedeutung|+en|znaczenie|Ich kenne die {Bedeutung} dieses Wortes nicht.|
+der Zusammenhang|Zusammenhänge|związek; kontekst|Man muss das Wort im {Zusammenhang} verstehen.|
+die Ausnahme|+n|wyjątek|{Ausnahmen} bestätigen die Regel.|
+diskutieren|r|dyskutować; przedyskutować|Wir haben stundenlang über Politik {diskutiert}.|🗣️
+vorschlagen|schlug vor, hat vorgeschlagen|proponować; zaproponować|Der Arzt hat mir eine Diät {vorgeschlagen}.|
+empfehlen|empfahl, hat empfohlen|polecać; zalecać; polecić; zalecić|Welches Gericht können Sie {empfehlen}?|👍
+raten|riet, hat geraten|radzić; zgadywać; doradzać; poradzić|Der Arzt hat mir zu mehr Bewegung {geraten}.|
+versprechen|versprach, hat versprochen|obiecywać; obiecać; przyrzekać|Du hast mir {versprochen}, pünktlich zu sein!|🤞
+lügen|log, hat gelogen|kłamać; skłamać|Pinocchio hat schon wieder {gelogen}.|🤥
+sich entschuldigen|r|przepraszać; przeprosić|Er hat sich bei ihr für den Fehler {entschuldigt}.|
+sich beschweren|r|skarżyć się; składać zażalenie; poskarżyć się; narzekać|Die Gäste haben sich über das kalte Essen {beschwert}.|
+beschreiben|beschrieb, hat beschrieben|opisywać; opisać|Können Sie den Täter {beschreiben}?|
+behaupten|r|twierdzić; utrzymywać|Er {behauptet}, er sei zu Hause gewesen.|
+beweisen|bewies, hat bewiesen|udowadniać; udowodnić; dowodzić|Können Sie {beweisen}, dass Sie unschuldig sind?|
+bestätigen|r|potwierdzać; potwierdzić|Bitte {bestätigen} Sie den Termin per E-Mail.|
+zustimmen|r+zu|zgadzać się; zgodzić się; przytakiwać|Da muss ich dir {zustimmen}, du hast recht.|👍
+ablehnen|r+ab|odrzucać; odmawiać; odrzucić|Mein Antrag wurde leider {abgelehnt}.|👎
+überzeugen|r|przekonywać; przekonać|Deine Argumente haben mich {überzeugt}.|
+warnen|r|ostrzegać; ostrzec|Ich habe dich vor ihm {gewarnt}!|⚠️
+bitten|bat, hat gebeten|prosić; poprosić|Er hat mich um Hilfe {gebeten}.|🙏
+nennen|nannte, hat genannt|nazywać; wymienić; nazwać; wymieniać|Sie haben ihren Sohn Max {genannt}.|
+bedeuten|r|znaczyć; oznaczać|Was {bedeutet} dieses Wort auf Deutsch?|
+meinen|r|sądzić; uważać; mieć na myśli|Was {meinst} du, sollen wir gehen?|
+sich erinnern|r|przypominać sobie; pamiętać; przypomnieć sobie|Ich kann mich nicht an seinen Namen {erinnern}.|
+überlegen|r|zastanawiać się; rozważać; zastanowić się; przemyśleć|Ich muss mir das noch {überlegen}.|🤔
+vermuten|r|przypuszczać; domyślać się|Ich weiß es nicht genau, aber ich {vermute} es.|
+bemerken|r|zauważać; spostrzegać; zauważyć; spostrzec|Niemand hat meine neue Frisur {bemerkt}.|
+erkennen|erkannte, hat erkannt|rozpoznawać; rozpoznać; poznać|Mit dem Bart habe ich dich nicht {erkannt}!|
+beachten|r|przestrzegać; zwracać uwagę|Bitte {beachten} Sie die Verkehrsregeln.|
+bezweifeln|r|wątpić; powątpiewać|Ich {bezweifle}, dass er die Wahrheit sagt.|
+klar||jasny; oczywisty; klarowny; jasne|Ist alles {klar} oder habt ihr noch Fragen?|
+deutlich||wyraźny; wyraźnie|Bitte sprechen Sie langsam und {deutlich}.|
+bestimmt||na pewno; określony; z pewnością|Mach dir keine Sorgen, er kommt {bestimmt} noch.|
+wahrscheinlich||prawdopodobny; prawdopodobnie|Der Himmel ist grau, {wahrscheinlich} regnet es bald.|
+vielleicht||może; być może|Ich weiß es noch nicht, {vielleicht} komme ich später.|
+eigentlich||właściwie; właściwy; w zasadzie|Was machst du {eigentlich} beruflich?|
+natürlich||oczywiście; naturalny; naturalnie|Kommst du mit? – Ja, {natürlich}!|
+leider||niestety|Ich kann {leider} nicht kommen, ich bin krank.|
+hoffentlich||miejmy nadzieję; oby|{Hoffentlich} regnet es morgen beim Picknick nicht!|🤞
+trotzdem||mimo to; pomimo tego; jednak|Es regnet, {trotzdem} gehen wir spazieren.|
+deshalb||dlatego; z tego powodu|Ich bin krank, {deshalb} bleibe ich zu Hause.|
+sondern||lecz; ale|Er kommt nicht aus Polen, {sondern} aus Tschechien.|
+außerdem||poza tym; ponadto; oprócz tego|Das Kleid ist zu teuer, {außerdem} passt es mir nicht.|
+überhaupt||w ogóle|Das interessiert mich {überhaupt} nicht.|
+fast||prawie; niemal|Ich bin {fast} fertig, nur noch eine Minute.|
+kaum||ledwo; ledwie; prawie nie|Du sprichst so leise, ich kann dich {kaum} verstehen.|
+wenigstens||przynajmniej; chociaż|Du hättest {wenigstens} anrufen können!|
+sogar||nawet|Alle sind gekommen, {sogar} der Chef.|
+ziemlich||dość; dosyć; całkiem|Der Test war {ziemlich} schwer, aber ich habe ihn geschafft.|
+unbedingt||koniecznie; bezwarunkowo|Den Film musst du {unbedingt} sehen, er ist toll!|
+seltsam||dziwny; osobliwy; dziwnie|In dem alten Haus hört man nachts {seltsame} Geräusche.|
+verständlich||zrozumiały; zrozumiale|Der Text ist für Laien leicht {verständlich}.|
+notwendig||konieczny; niezbędny|Eine Operation ist zum Glück nicht {notwendig}.|
+# zwroty
+die Daumen drücken||trzymać kciuki|Morgen hast du Prüfung? Ich drücke dir die {Daumen}!|🤞
+Angst haben||bać się|Viele Kinder haben {Angst} vor Hunden.|
+recht haben||mieć rację|Du hast {recht}, das war mein Fehler.|
+Bescheid sagen||dać znać; dawać znać; powiadomić|Sag mir bitte {Bescheid}, wenn du da bist.|
+Platz nehmen||usiąść; zająć miejsce; siadać|Bitte nehmen Sie {Platz}, der Arzt kommt gleich.|
+zu Fuß gehen||iść pieszo; iść na piechotę; chodzić pieszo|Es ist nicht weit, wir können zu {Fuß} gehen.|🚶
+Schluss machen||zerwać; skończyć; zerwać z kimś|Nach dem Streit hat sie mit ihm {Schluss} gemacht.|💔
+auf jeden Fall||w każdym razie; na pewno; koniecznie|Ich komme auf jeden {Fall}, versprochen!|
+auf keinen Fall||w żadnym wypadku; pod żadnym pozorem|Das darfst du auf keinen {Fall} verraten!|
+zum ersten Mal||po raz pierwszy; pierwszy raz|Ich bin heute zum ersten {Mal} in Wien.|
+Sport treiben||uprawiać sport|Um fit zu bleiben, sollte man Sport {treiben}.|🏋️
+einen Fehler machen||popełnić błąd; popełniać błąd; zrobić błąd|Jeder macht mal einen {Fehler}.|
+in Ordnung sein||być w porządku|Mach dir keine Sorgen, es ist alles in {Ordnung}.|👌
+den Tisch decken||nakrywać do stołu; nakryć do stołu|Das Essen ist fertig, kannst du bitte den Tisch {decken}?|🍽️
+Rücksicht nehmen||mieć wzgląd; liczyć się z kimś|Nehmen Sie bitte {Rücksicht} auf die Nachbarn und seien Sie leise.|
+eine Rolle spielen||odgrywać rolę; grać rolę|Geld spielt für ihn keine {Rolle}.|
+Spaß machen||sprawiać przyjemność; sprawiać frajdę; bawić|Deutsch lernen macht {Spaß}!|
+in der Nähe||w pobliżu; niedaleko|Gibt es hier in der {Nähe} einen Supermarkt?|
+von Anfang an||od początku; od samego początku|Ich wusste von {Anfang} an, dass das nicht klappt.|
+im Großen und Ganzen||ogólnie rzecz biorąc; w sumie; z grubsza|Im {Großen} und Ganzen bin ich zufrieden.|

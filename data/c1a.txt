@@ -1,0 +1,223 @@
+# jedzenie
+die Kost|-|pożywienie; strawa; wyżywienie|Nach der Magen-OP darf er nur leichte {Kost} zu sich nehmen.|
+der Genuss|Genüsse|rozkosz; przyjemność; spożycie|Dieser Wein ist ein wahrer {Genuss}.|🍷
+der Gaumen|=|podniebienie|Ein Gericht für den verwöhnten {Gaumen}.|
+die Zubereitung|+en|przyrządzanie; przygotowanie|Die {Zubereitung} dauert etwa eine halbe Stunde.|
+das Festmahl|+e|uczta; bankiet|Zur Hochzeit des Prinzen gab es ein {Festmahl}.|
+der Leckerbissen|=|smakołyk; przysmak; łakoć|Trüffel sind ein {Leckerbissen} für Kenner.|
+die Völlerei|+en|obżarstwo|{Völlerei} ist eine der sieben Todsünden.|
+die Unverträglichkeit|+en|nietolerancja|Wegen einer {Unverträglichkeit} verzichtet sie auf Milch.|
+der Zusatzstoff|+e|dodatek do żywności; substancja dodatkowa|Bio-Produkte enthalten kaum {Zusatzstoffe}.|
+die Verpflegung|-|wyżywienie; prowiant|Unterkunft und {Verpflegung} sind im Preis inbegriffen.|
+der Nachschlag|Nachschläge|dokładka; repeta|Die Suppe ist köstlich, darf ich noch einen {Nachschlag} haben?|
+das Gebäck|-|ciasteczka; wypieki; pieczywo cukiernicze|Zum Tee reicht sie feines {Gebäck}.|🍪
+schlemmen|r|ucztować; zajadać się|An den Feiertagen wird bei uns richtig {geschlemmt}.|
+nippen|r|popijać; sączyć|Sie {nippte} nur vorsichtig an ihrem Sekt.|🥂
+schmoren|r|dusić|Das Fleisch muss zwei Stunden bei niedriger Hitze {schmoren}.|
+abschmecken|r+ab|doprawiać do smaku; doprawić do smaku|Zum Schluss die Soße mit Salz und Pfeffer {abschmecken}.|
+deftig||sycący; treściwy; konkretny|Bayern ist für seine {deftige} Küche bekannt.|
+bekömmlich||lekkostrawny; łatwostrawny|Gekochtes Gemüse ist {bekömmlicher} als rohes.|
+ranzig||zjełczały|Die alte Butter riecht {ranzig}.|🧈
+herb||cierpki; wytrawny; gorzkawy|Dunkle Schokolade hat einen {herben} Geschmack.|
+üppig||obfity; bujny; wystawny|Nach dem {üppigen} Abendessen konnte sich niemand mehr bewegen.|
+# dom
+die Behausung|+en|lokum; siedziba; schronienie|Die ärmliche {Behausung} bestand aus Wellblech.|
+die Bleibe|+n|dach nad głową; lokum; kąt|Nach der Trennung suchte er dringend eine neue {Bleibe}.|
+das Gemäuer|=|mury; stare mury|In dem alten {Gemäuer} soll es spuken.|
+das Gerüst|+e|rusztowanie|Die Maler stehen auf einem hohen {Gerüst}.|
+die Instandhaltung|+en|utrzymanie; konserwacja|Die {Instandhaltung} des Schlosses kostet Millionen.|
+die Sanierung|+en|remont generalny; modernizacja; uzdrowienie|Die {Sanierung} des Altbaus dauert ein Jahr.|
+der Mietspiegel|=|zestawienie stawek czynszu; tabela stawek czynszu|Laut {Mietspiegel} zahlen wir zu viel.|
+das Inventar|+e|inwentarz; wyposażenie|Die Lampen gehören zum {Inventar} der Wohnung.|
+der Trödel|-|starocie; rupiecie; graty|Auf dem Dachboden liegt nur alter {Trödel}.|
+das Gerümpel|-|rupiecie; graty|Der Keller ist voller {Gerümpel}, wir müssen ausmisten.|
+das Scharnier|+e|zawias|Die Tür quietscht, man muss das {Scharnier} ölen.|
+die Geborgenheit|-|poczucie bezpieczeństwa; bezpieczeństwo|In Omas Haus fand sie Wärme und {Geborgenheit}.|
+entrümpeln|r|opróżniać z rupieci; odgracać; odgracić|Am Wochenende wollen wir den Dachboden {entrümpeln}.|
+abdichten|r+ab|uszczelniać; uszczelnić|Im Winter zieht es, wir müssen die Fenster {abdichten}.|
+hausen|r|mieszkać w złych warunkach; gnieździć się; grasować|Sie mussten zu sechst in einem Zimmer {hausen}.|
+verriegeln|r|zaryglować; ryglować|Aus Angst vor Einbrechern {verriegelte} er die Tür.|
+quietschen|r|skrzypieć; piszczeć|Die alte Tür {quietscht} beim Öffnen.|
+wohnlich||przytulny; przyjemny do mieszkania|Mit Teppichen und Kissen wird der Raum gleich {wohnlicher}.|
+karg||skromny; ubogi; surowy; jałowy|Die Zelle des Mönchs war {karg} eingerichtet.|
+marode||zrujnowany; zniszczony; podupadły|Die {maroden} Brücken müssen dringend saniert werden.|
+# ubrania
+die Tracht|+en|strój ludowy; strój regionalny|Zum Oktoberfest tragen viele {Tracht}.|
+die Robe|+n|toga; suknia wieczorowa|Der Richter trägt eine schwarze {Robe}.|
+der Lumpen|=|łachman; szmata|Der Bettler war in {Lumpen} gehüllt.|
+die Borte|+n|lamówka; taśma ozdobna; obszycie|Der Rock ist mit einer goldenen {Borte} verziert.|
+die Spitze|+n|koronka; szpic; czubek; wierzchołek|Das Brautkleid ist aus feinster {Spitze}.|
+das Geschmeide|=|klejnoty; biżuteria|Die Königin trug kostbares {Geschmeide}.|👑
+die Garderobe|+n|garderoba; szatnia|Bitte geben Sie Ihren Mantel an der {Garderobe} ab.|
+die Aufmachung|+en|strój; szata graficzna; oprawa|In dieser schrillen {Aufmachung} lasse ich dich nicht aus dem Haus.|
+sich kleiden|r|ubierać się|Sie weiß, wie man sich elegant {kleidet}.|
+besticken|r|haftować; wyhaftować|Die Bluse wurde von Hand {bestickt}.|🪡
+knöpfen|r|zapinać na guziki; zapinać|Man kann das Kleid hinten {knöpfen}.|
+ausgefallen||oryginalny; niezwykły; ekstrawagancki|Sie ist für ihren {ausgefallenen} Modegeschmack bekannt.|
+schlicht||prosty; skromny; po prostu|Das Kleid ist {schlicht}, aber elegant.|
+maßgeschneidert||szyty na miarę; skrojony na miarę|Der {maßgeschneiderte} Anzug sitzt perfekt.|
+abgetragen||znoszony; zużyty|Der {abgetragene} Mantel hat schon Löcher.|
+zeitlos||ponadczasowy|Das kleine Schwarze ist {zeitlos} elegant.|
+leger||swobodny; na luzie; swobodnie|Am Casual Friday kommen alle {leger} gekleidet.|
+# cialo
+das Leiden|=|cierpienie; dolegliwość; schorzenie|Der Tod erlöste ihn von seinem {Leiden}.|
+das Wohlbefinden|-|dobre samopoczucie; samopoczucie|Yoga steigert das körperliche {Wohlbefinden}.|🧘
+die Beschwerde|+n|dolegliwość; zażalenie; skarga|Die {Beschwerde} des Kunden wurde sofort bearbeitet.|
+der Eingriff|+e|zabieg; ingerencja; operacja|Der {Eingriff} erfolgt unter Vollnarkose.|
+die Narkose|+n|narkoza; znieczulenie ogólne|Aus der {Narkose} erwacht, wusste er nicht, wo er war.|
+die Genesung|-|powrót do zdrowia; rekonwalescencja|Wir wünschen dir eine baldige {Genesung}!|
+der Rückfall|Rückfälle|nawrót; recydywa|Nach einem Jahr ohne Alkohol erlitt er einen {Rückfall}.|
+die Seuche|+n|zaraza; epidemia|Im Mittelalter tötete die {Seuche} Millionen.|🦠
+der Erreger|=|zarazek; patogen; czynnik chorobotwórczy|Der {Erreger} wird durch Tröpfchen übertragen.|🦠
+das Geschwür|+e|wrzód; owrzodzenie|Im Magen fand der Arzt ein {Geschwür}.|
+die Lähmung|+en|paraliż; porażenie|Eine {Lähmung} der Beine zwang ihn in den Rollstuhl.|
+das Gebrechen|=|ułomność; dolegliwość; niedomaganie|Mit dem Alter kommen die {Gebrechen}.|
+die Anfälligkeit|+en|podatność; skłonność|Stress erhöht die {Anfälligkeit} für Infekte.|
+die Veranlagung|+en|predyspozycja; skłonność; zdolność|Zu Allergien hat er eine genetische {Veranlagung}.|
+das Wesen|=|istota; natura; usposobienie|Der Mensch ist ein soziales {Wesen}.|
+die Gebärde|+n|gest|Gehörlose verständigen sich mit {Gebärden}.|🤟
+die Miene|+n|mina; wyraz twarzy|Mit ernster {Miene} verkündete der Arzt das Ergebnis.|
+die Haltung|+en|postawa; stanowisko; hodowla|Eine gerade {Haltung} ist gut für den Rücken.|
+die Pubertät|-|okres dojrzewania; dojrzewanie|In der {Pubertät} streiten viele mit ihren Eltern.|
+genesen|genas, ist genesen|wracać do zdrowia; wyzdrowieć|Nach langer Krankheit ist sie endlich {genesen}.|
+lindern|r|łagodzić; złagodzić; uśmierzać|Diese Tropfen {lindern} den Schmerz.|
+röcheln|r|rzęzić; charczeć|Der Schwerkranke {röchelte} nur noch leise.|
+hinken|r|kuleć; utykać|Seit dem Unfall {hinkt} er auf dem linken Bein.|
+taumeln|rs|zataczać się; chwiać się|Der Betrunkene ist über die Straße {getaumelt}.|
+blinzeln|r|mrugać; mrużyć oczy|Im grellen Licht musste sie {blinzeln}.|
+schielen|r|zezować; zerkać|Das Kind trägt eine Brille, weil es {schielt}.|
+chronisch||przewlekły; chroniczny; chronicznie|Sie leidet an {chronischen} Kopfschmerzen.|
+tödlich||śmiertelny; śmiertelnie|Der Biss dieser Schlange ist {tödlich}.|☠️
+unheilbar||nieuleczalny; nieuleczalnie|Der Patient ist leider {unheilbar} krank.|
+gebrechlich||zniedołężniały; niedołężny; słabowity|Der {gebrechliche} Greis konnte kaum noch gehen.|
+steif||sztywny; sztywno|Nach der langen Fahrt war mein Nacken ganz {steif}.|
+benommen||oszołomiony; otępiały|Von den Medikamenten fühlte er sich {benommen}.|
+# ludzie
+der Angehörige|+n|członek rodziny; bliski; krewny|Nur nahe {Angehörige} dürfen den Patienten besuchen.|
+das Oberhaupt|Oberhäupter|głowa; zwierzchnik|Der Papst ist das {Oberhaupt} der katholischen Kirche.|
+der Sprössling|+e|latorośl; potomek; pociecha|Stolz zeigte der Vater Fotos seines {Sprösslings}.|
+der Lebensgefährte|+n|partner życiowy; towarzysz życia; partner|Mit ihrem {Lebensgefährten} ist sie nicht verheiratet.|
+der Weggefährte|+n|towarzysz; towarzysz drogi; kompan|Alte {Weggefährten} erinnerten sich an den Verstorbenen.|
+der Mitmensch|+en|bliźni|Man sollte Respekt vor seinen {Mitmenschen} haben.|
+die Zugehörigkeit|+en|przynależność|Das Trikot zeigt die {Zugehörigkeit} zur Mannschaft.|
+die Herkunft|Herkünfte|pochodzenie|Niemand darf wegen seiner {Herkunft} diskriminiert werden.|
+die Abstammung|+en|pochodzenie; rodowód|Sie ist adliger {Abstammung}.|
+das Ansehen|-|prestiż; poważanie; reputacja|Ärzte genießen ein hohes {Ansehen}.|
+der Ruf|+e|reputacja; sława; wołanie|Der Skandal hat seinem {Ruf} geschadet.|
+die Zuwendung|+en|troska; uwaga; wsparcie finansowe|Kinder brauchen Liebe und {Zuwendung}.|
+die Geselligkeit|+en|życie towarzyskie; towarzyskość|Er liebt die {Geselligkeit} am Stammtisch.|
+der Zwist|+e|waśń; niezgoda; spór|Zwischen den Familien herrscht seit Jahren {Zwist}.|
+die Feindschaft|+en|wrogość; nieprzyjaźń|Zwischen Romeos und Julias Familien herrschte {Feindschaft}.|
+der Schwarm|Schwärme|obiekt westchnień; rój; ławica|Ein {Schwarm} Bienen flog durch den Garten.|
+der Mitläufer|=|konformista; człowiek idący za tłumem|Er war kein Täter, nur ein {Mitläufer}.|
+der Heuchler|=|hipokryta; obłudnik|Er predigt Wasser und trinkt Wein, dieser {Heuchler}!|
+der Angeber|=|pozer; chwalipięta; bufon|Ständig prahlt er mit seinem Auto, so ein {Angeber}!|
+der Draufgänger|=|ryzykant; śmiałek; zawadiaka|Ohne Helm und viel zu schnell: Er ist ein echter {Draufgänger}.|
+der Eigenbrötler|=|odludek; dziwak; samotnik|Der {Eigenbrötler} lebt allein mit seinen Büchern im Wald.|
+großziehen|zog groß, hat großgezogen|wychowywać; wychować; odchować|Sie hat ihre Kinder allein {großgezogen}.|
+sich anfreunden|r+an|zaprzyjaźnić się; zaprzyjaźniać się|Die neue Schülerin hat sich schnell mit Lena {angefreundet}.|
+sich entfremden|r|oddalić się od siebie; stać się obcym; oddalać się|Durch die Distanz haben sich die Partner {entfremdet}.|
+verehren|r|wielbić; czcić; adorować|Die Fans {verehren} den Sänger wie einen Gott.|
+verachten|r|gardzić; pogardzać|Ich {verachte} Menschen, die Tiere quälen.|
+lästern|r|obgadywać; plotkować złośliwie|Hinter ihrem Rücken {lästern} die Kollegen über sie.|
+meiden|mied, hat gemieden|unikać; stronić od|Seit dem Streit {meidet} er mich.|
+bevormunden|r|traktować jak dziecko; decydować za kogoś; narzucać wolę|Ich bin erwachsen, hör auf, mich zu {bevormunden}!|
+ebenbürtig||równy; dorównujący|Im Schach ist sie ihm absolut {ebenbürtig}.|
+angesehen||poważany; szanowany; ceniony|Er ist ein {angesehener} Chirurg.|
+betagt||leciwy; sędziwy; w podeszłym wieku|Die {betagte} Dame feierte ihren 95. Geburtstag.|👵
+verwitwet||owdowiały|Seit dem Tod seiner Frau ist er {verwitwet}.|
+# uczucia
+die Zuversicht|-|ufność; optymizm; otucha|Trotz der Krise blickt sie mit {Zuversicht} in die Zukunft.|
+die Ehrfurcht|-|głęboki szacunek; cześć; respekt|Voller {Ehrfurcht} betraten sie den Dom.|
+die Wehmut|-|melancholia; nostalgia; rzewność|Mit {Wehmut} dachte sie an ihre Jugend zurück.|
+der Kummer|-|zmartwienie; zgryzota; smutek|Vor lauter {Kummer} konnte sie nichts mehr essen.|
+der Groll|-|uraza; żal|Er hegt immer noch {Groll} gegen seinen Bruder.|
+die Empörung|-|oburzenie|Die Preiserhöhung löste allgemeine {Empörung} aus.|😤
+die Verachtung|-|pogarda|Voller {Verachtung} sah sie den Lügner an.|
+die Genugtuung|+en|satysfakcja; zadośćuczynienie|Mit {Genugtuung} sah er, wie sein Rivale verlor.|
+die Schadenfreude|-|radość z cudzego nieszczęścia; złośliwa satysfakcja|Aus {Schadenfreude} lachte er, als sein Rivale stolperte.|
+die Gemütlichkeit|-|przytulność; przytulna atmosfera|Kerzen und Tee sorgen für {Gemütlichkeit}.|
+das Einfühlungsvermögen|-|empatia; zdolność wczuwania się|Eine Therapeutin braucht viel {Einfühlungsvermögen}.|
+die Besonnenheit|-|rozwaga; opanowanie|Dank der {Besonnenheit} des Piloten überlebten alle.|
+die Ungeduld|-|niecierpliwość|Voller {Ungeduld} schaute er alle zwei Minuten auf die Uhr.|
+der Trotz|-|przekora; upór|Aus {Trotz} aß das Kind seinen Teller nicht leer.|
+die Bosheit|+en|złośliwość; złość; podłość|Das hat er aus reiner {Bosheit} getan.|
+der Übermut|-|brawura; swawola; zuchwałość|Aus {Übermut} sprang er vom Dach in den Pool.|
+das Unbehagen|-|niepokój; dyskomfort; skrępowanie|Im dunklen Keller verspürte sie ein leises {Unbehagen}.|
+das Gemüt|+er|usposobienie; umysł; dusza|Die Entscheidung erhitzte die {Gemüter}.|
+die Hingabe|-|oddanie; poświęcenie|Mit viel {Hingabe} pflegt er seinen Rosengarten.|
+die Ernüchterung|+en|otrzeźwienie; rozczarowanie|Auf die erste Euphorie folgte schnell die {Ernüchterung}.|
+sich sehnen|r|tęsknić; pragnąć|Nach dem langen Winter {sehne} ich mich nach Sonne.|
+schmollen|r|dąsać się|Das Kind sitzt in der Ecke und {schmollt}.|
+grübeln|r|rozmyślać; głowić się; rozpamiętywać|Nachts liegt er wach und {grübelt} über seine Zukunft.|
+verblüffen|r|zadziwiać; zdumiewać; wprawić w osłupienie|Der Zauberer hat das Publikum {verblüfft}.|🎩
+kränken|r|urazić; ranić; zranić|Seine abfällige Bemerkung hat sie tief {gekränkt}.|
+einschüchtern|r+ein|zastraszać; onieśmielać; zastraszyć|Lass dich von seinen Drohungen nicht {einschüchtern}!|
+ermutigen|r|zachęcać; dodawać otuchy; zachęcić|Meine Lehrerin hat mich {ermutigt}, Medizin zu studieren.|
+aufmuntern|r+auf|pocieszać; rozweselać; dodawać otuchy|Sie war traurig, also wollte ich sie mit einem Witz {aufmuntern}.|
+schwärmen|r|zachwycać się; rozpływać się|Sie {schwärmt} von ihrem Urlaub auf Bali.|
+sich überwinden|überwand, hat überwunden|przełamać się; przemóc się; przezwyciężyć się|Ich musste mich {überwinden}, ins kalte Wasser zu springen.|
+gelassen||opanowany; spokojny; spokojnie|Trotz des Chaos blieb sie völlig {gelassen}.|😌
+ausgelassen||rozbawiony; swawolny; żywiołowy|Auf der Party herrschte eine {ausgelassene} Stimmung.|🥳
+niedergeschlagen||przygnębiony; przybity|Nach der Absage war er tagelang {niedergeschlagen}.|😞
+übermütig||zbyt pewny siebie; swawolny; zuchwały|Nach dem dritten Sieg wurden sie {übermütig} und verloren.|
+jähzornig||porywczy; wybuchowy; popędliwy|Der {jähzornige} Mann warf den Teller an die Wand.|
+aufbrausend||wybuchowy; porywczy; popędliwy|Wegen seines {aufbrausenden} Charakters streitet er oft.|
+einfühlsam||empatyczny; wyrozumiały; empatycznie|Die {einfühlsame} Ärztin nahm sich viel Zeit für mich.|
+herzlich||serdeczny; serdecznie|{Herzlichen} Glückwunsch zum Geburtstag!|
+verbittert||zgorzkniały; rozgoryczony|Nach dem ungerechten Urteil war er ein {verbitterter} alter Mann.|
+hämisch||złośliwy; szyderczy; złośliwie|Bei meinem Sturz grinste er {hämisch}.|
+zimperlich||przewrażliwiony; delikatny; cackający się|Sei nicht so {zimperlich}, das ist nur ein Kratzer!|
+schlagfertig||mający cięty język; cięty; błyskotliwy|Sie ist {schlagfertig} und hat immer eine Antwort parat.|
+hartnäckig||uparty; uporczywy; uporczywie|Der {hartnäckige} Fleck geht einfach nicht raus.|
+eigensinnig||uparty; krnąbrny; przekorny|Der {eigensinnige} Junge hört auf niemanden.|
+gutmütig||dobroduszny; poczciwy; dobrodusznie|Der riesige Hund ist {gutmütig} und tut niemandem etwas.|
+hinterlistig||podstępny; przebiegły; podstępnie|Die {hinterlistige} Hexe lockte die Kinder ins Haus.|
+aufrichtig||szczery; szczerze|Mein {aufrichtiges} Beileid!|
+unbeholfen||niezdarny; nieporadny; niezdarnie|Seine ersten Tanzschritte waren noch recht {unbeholfen}.|
+anhänglich||przywiązany; przylepny|Die {anhängliche} Katze folgt mir überallhin.|
+# praca
+die Belegschaft|+en|załoga; personel|Die gesamte {Belegschaft} protestierte gegen die Schließung.|
+der Werdegang|Werdegänge|przebieg kariery; droga zawodowa|Erzählen Sie uns etwas über Ihren beruflichen {Werdegang}.|
+die Zulage|+n|dodatek; dodatek do pensji|Für die Nachtschicht gibt es eine {Zulage}.|
+die Abfindung|+en|odprawa|Bei der Entlassung bekam er eine hohe {Abfindung}.|
+die Vergütung|+en|wynagrodzenie; zapłata|Die {Vergütung} richtet sich nach dem Tarifvertrag.|
+das Honorar|+e|honorarium|Der Anwalt verlangt ein hohes {Honorar}.|
+die Insolvenz|+en|niewypłacalność; upadłość|Die Airline musste {Insolvenz} anmelden.|
+der Konkurs|+e|bankructwo; upadłość|Die Firma ging in {Konkurs}.|
+der Gläubiger|=|wierzyciel|Die {Gläubiger} fordern ihr Geld zurück.|
+der Schuldner|=|dłużnik|Der {Schuldner} kann den Kredit nicht zurückzahlen.|
+die Bilanz|+en|bilans|Am Jahresende zieht die Firma {Bilanz}.|
+der Haushaltsplan|Haushaltspläne|budżet; plan budżetowy|Der Bundestag berät über den {Haushaltsplan}.|
+die Konjunktur|+en|koniunktura|Dank der guten {Konjunktur} sinkt die Arbeitslosigkeit.|
+der Aufschwung|Aufschwünge|ożywienie gospodarcze; rozkwit; ożywienie|Nach der Krise kam der wirtschaftliche {Aufschwung}.|📈
+der Engpass|Engpässe|wąskie gardło; niedobór|Bei Medikamenten gibt es derzeit einen {Engpass}.|
+die Rücklage|+n|rezerwa; oszczędności|Für Notfälle sollte man {Rücklagen} bilden.|
+der Wohlstand|-|dobrobyt|Nach dem Krieg wuchs der {Wohlstand}.|
+das Vermögen|=|majątek; zdolność|Mit Aktien hat er ein {Vermögen} verdient.|💰
+der Fachkräftemangel|-|niedobór wykwalifikowanych pracowników|Wegen des {Fachkräftemangels} bleiben viele Stellen unbesetzt.|
+die Zusammenarbeit|-|współpraca|Wir danken Ihnen für die gute {Zusammenarbeit}.|🤝
+die Befugnis|+se|uprawnienie; kompetencja|Dazu habe ich keine {Befugnis}, fragen Sie den Chef.|
+der Nachweis|+e|dowód; zaświadczenie; potwierdzenie|Bitte legen Sie einen {Nachweis} über Ihr Einkommen vor.|
+die Zielstrebigkeit|-|dążenie do celu; konsekwencja|Mit Fleiß und {Zielstrebigkeit} erreichte sie alles.|
+die Belastbarkeit|-|odporność na stres; wytrzymałość|In der Anzeige wird {Belastbarkeit} unter Stress verlangt.|
+die Schlichtung|+en|mediacja; rozjemstwo|Der Tarifstreit endete mit einer {Schlichtung}.|
+bewältigen|r|sprostać; uporać się; poradzić sobie z|Wie willst du diese Menge Arbeit allein {bewältigen}?|
+beitragen|trug bei, hat beigetragen|przyczyniać się; przyczynić się|Alle haben zum Erfolg des Projekts {beigetragen}.|
+einreichen|r+ein|składać; złożyć|Der Antrag muss bis Freitag {eingereicht} werden.|
+veranlassen|r|zarządzić; spowodować; skłonić|Der Chef hat eine Überprüfung {veranlasst}.|
+abwickeln|r+ab|przeprowadzać; realizować; finalizować|Die Bank {wickelt} alle Zahlungen ab.|
+aushandeln|r+aus|wynegocjować|Die Gewerkschaft hat höhere Löhne {ausgehandelt}.|
+erwirtschaften|r|wypracować; wypracowywać|Das Unternehmen hat einen hohen Gewinn {erwirtschaftet}.|
+veräußern|r|zbywać; zbyć; sprzedać|Die Erben wollen das Grundstück {veräußern}.|
+haften|r|odpowiadać; ponosić odpowiedzialność; przylegać|Für Garderobe wird nicht {gehaftet}.|
+sich etablieren|r|ugruntować swoją pozycję; zadomowić się; ustalić się|Das Start-up konnte sich auf dem Markt {etablieren}.|
+delegieren|r|delegować; oddelegować|Ein guter Chef kann Aufgaben {delegieren}.|
+einarbeiten|r+ein|wdrażać; wdrożyć; przyuczać|Sie soll den neuen Kollegen {einarbeiten}.|
+lukrativ||lukratywny; intratny; dochodowy|Er bekam ein {lukratives} Angebot von der Konkurrenz.|
+ehrenamtlich||społeczny; honorowy; społecznie; jako wolontariusz|Sie arbeitet {ehrenamtlich} im Altersheim.|
+zielstrebig||konsekwentny; dążący do celu; ambitny|Sie ist {zielstrebig} und weiß genau, was sie will.|
+unentgeltlich||nieodpłatny; bezpłatny; nieodpłatnie|Die Beratung ist {unentgeltlich}.|
+wohlhabend||zamożny; majętny|Die {wohlhabende} Familie besitzt drei Villen.|
+mittellos||bez środków do życia; ubogi|Nach der Pleite stand er völlig {mittellos} da.|
+rentabel||rentowny; opłacalny|Die Filiale ist nicht {rentabel} und wird geschlossen.|
