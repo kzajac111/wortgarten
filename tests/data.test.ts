@@ -4,7 +4,7 @@ import { REBUS, WORDS } from '../src/lib/words'
 
 describe('baza słów', () => {
   it('jest duża i bez duplikatów', () => {
-    expect(WORDS.length).toBeGreaterThan(2500)
+    expect(WORDS.length).toBeGreaterThan(5000)
     const seen = new Set<string>()
     const dup = WORDS.filter((w) => seen.has(w.id) || !seen.add(w.id)).map((w) => `${w.id} (${w.level})`)
     expect(dup).toEqual([])

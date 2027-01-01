@@ -4,7 +4,7 @@ Aplikacja do nauki niemieckich słówek dla osób, które nie zaczynają od zera
 
 ## Co jest w środku
 
-- ok. 3000 haseł z polskimi znaczeniami (zwykle kilka synonimów), formami i przykładowym zdaniem
+- ok. 5800 haseł z polskimi znaczeniami (zwykle kilka synonimów), formami i przykładowym zdaniem
 - pisanie odpowiedzi w obu kierunkach, obrazki, rebusy ze złożeń, rodzajniki, liczba mnoga, formy czasowników, zdania z luką
 - ścisłe ocenianie: wielkość liter, umlauty i ß mają znaczenie
 - słowo jest nauczone po 4 poprawnych odpowiedziach w różnych dniach, potem wraca po 14, 30, 90 i 180 dniach
@@ -30,7 +30,7 @@ npm run build    # wersja produkcyjna w dist/
 
 ## Dodawanie i poprawianie słów
 
-Pliki `data/<poziom>….txt`, jedno hasło w wierszu; `# nazwa` zaczyna kategorię.
+Pliki `data/<poziom>.txt`, jedno hasło w wierszu; `# nazwa` zaczyna kategorię.
 
 ```
 hasło | formy | znaczenia po średniku | zdanie z {luką} | emoji (opcjonalnie)

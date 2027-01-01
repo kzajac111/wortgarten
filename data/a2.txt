@@ -41,6 +41,31 @@ salzig||słony|Die Pommes sind zu {salzig}.|
 sauer||kwaśny; zły|Zitronen schmecken {sauer}.|
 scharf||ostry; pikantny; ostro|Dieses Curry ist mir zu {scharf}.|🌶️
 satt||syty; najedzony|Nein danke, ich bin schon {satt}.|
+die Ananas|=|ananas|Die {Ananas} hat oben grüne Blätter und ist innen gelb.|🍍
+die Melone|+n|melon|Im Sommer esse ich gern kalte {Melone}.|🍈
+die Paprika|+s|papryka|Für den Salat schneide ich eine rote {Paprika}.|🫑
+die Karotte|+n|marchewka; marchew|Hasen fressen gern {Karotten}.|🥕
+der Brokkoli|+s|brokuł; brokuły|Zum Fisch gibt es grünen {Brokkoli}.|🥦
+die Olive|+n|oliwka|Auf der Pizza sind schwarze {Oliven}.|🫒
+die Bohne|+n|fasola|Ins Chili kommen rote {Bohnen}.|🫘
+der Mais|-|kukurydza|Aus {Mais} macht man Popcorn.|🌽
+das Hähnchen|=|kurczak|Zum Mittagessen gibt es {Hähnchen} mit Pommes.|🍗
+die Pommes|pl|frytki|Zum Burger nehme ich {Pommes} mit Ketchup.|🍟
+der Joghurt|+s|jogurt|Zum Frühstück esse ich {Joghurt} mit Obst.|
+die Marmelade|+n|dżem; marmolada|Oma kocht aus den Erdbeeren {Marmelade}.|
+der Keks|+e|ciastko; herbatnik|Die Kinder haben alle {Kekse} aus der Dose gegessen.|🍪
+der/das Bonbon|+s|cukierek|Die Kinder bekommen ein {Bonbon} zum Lutschen.|🍬
+das Öl|+e|olej; oliwa|Den Salat mache ich mit Essig und {Öl}.|
+der Pfeffer|-|pieprz|Salz und {Pfeffer} stehen auf dem Tisch.|
+der Senf|+e|musztarda|Die Wurst esse ich mit {Senf}.|
+das Getränk|+e|napój|Möchten Sie ein kaltes {Getränk}?|🥤
+die Limonade|+n|lemoniada|Im Sommer machen wir {Limonade} aus Zitronen.|
+das Mineralwasser|-|woda mineralna|Ein {Mineralwasser} ohne Kohlensäure, bitte.|
+der Nachtisch|+e|deser|Als {Nachtisch} gibt es Eis.|🍨
+die Vorspeise|+n|przystawka|Als {Vorspeise} nehme ich die Suppe.|
+das Stück|+e|kawałek; sztuka|Möchtest du noch ein {Stück} Kuchen?|
+grillen|r|grillować|Im Sommer {grillen} wir oft im Garten.|
+
 # dom
 die Miete|+n|czynsz|Die {Miete} in München ist sehr hoch.|
 der Mieter|=|najemca; lokator|Die {Mieter} beschweren sich über den Lärm.|
@@ -70,6 +95,23 @@ waschen|wusch, hat gewaschen|myć; prać; umyć; wyprać|Er {wäscht} jeden Sams
 gemütlich||przytulny; przytulnie|Euer Wohnzimmer ist richtig {gemütlich}.|
 sauber||czysty; czysto|Das Hotelzimmer war sehr {sauber}.|
 schmutzig||brudny|Deine Schuhe sind ganz {schmutzig}.|
+das Kinderzimmer|=|pokój dziecięcy|Die Spielsachen liegen im {Kinderzimmer}.|
+das Esszimmer|=|jadalnia|Die Familie sitzt im {Esszimmer} am Tisch.|
+das Arbeitszimmer|=|gabinet|In ihrem {Arbeitszimmer} steht ein Schreibtisch.|
+der Schreibtisch|+e|biurko|Der Computer steht auf dem {Schreibtisch}.|
+der Kleiderschrank|Kleiderschränke|szafa na ubrania; szafa|Die Hemden hängen im {Kleiderschrank}.|
+die Garage|+n|garaż|Das Auto steht in der {Garage}.|
+die Terrasse|+n|taras|Im Sommer frühstücken wir auf der {Terrasse}.|
+der Eingang|Eingänge|wejście|Der {Eingang} ist auf der anderen Seite des Hauses.|
+der Ausgang|Ausgänge|wyjście|Wo ist hier bitte der {Ausgang}?|
+der Stock|-|piętro|Wir wohnen im dritten {Stock}.|
+die Bettdecke|+n|kołdra|Mir ist kalt, gib mir bitte die {Bettdecke}!|
+das Licht|+er|światło|Mach bitte das {Licht} aus!|💡
+die Mikrowelle|+n|mikrofalówka; kuchenka mikrofalowa|Ich wärme die Suppe in der {Mikrowelle} auf.|
+das Shampoo|+s|szampon|Zum Haarewaschen brauche ich {Shampoo}.|🧴
+die Zahnpasta|Zahnpasten|pasta do zębów|Ich brauche eine Zahnbürste und {Zahnpasta}.|
+der Mülleimer|=|kosz na śmieci; śmietnik|Wirf das Papier in den {Mülleimer}!|🗑️
+
 # ubrania
 der Pullover|=|sweter|Im Winter trage ich dicke {Pullover}.|
 der Mantel|Mäntel|płaszcz|Im Herbst trägt sie einen langen {Mantel}.|🧥
@@ -90,6 +132,18 @@ anprobieren|probierte an, hat anprobiert|przymierzać; przymierzyć|Kann ich das
 passen|r|pasować|Die Schuhe haben leider nicht {gepasst}.|
 eng||wąski; ciasny; ciasno|Die Jeans ist mir zu {eng}.|
 weit||szeroki; daleki; daleko; luźny|Zum Bahnhof ist es nicht {weit}.|
+das T-Shirt|+s|koszulka; T-shirt|Im Sommer trage ich Jeans und {T-Shirt}.|👕
+die Jeans|=|dżinsy; jeansy|Zur Arbeit trage ich eine blaue {Jeans}.|👖
+die Bluse|+n|bluzka|Sie trägt eine weiße {Bluse} zum Rock.|👚
+die Sandale|+n|sandał|Im Sommer trage ich {Sandalen}.|👡
+die Sonnenbrille|+n|okulary przeciwsłoneczne|Die Sonne blendet, wo ist meine {Sonnenbrille}?|🕶️
+die Handtasche|+n|torebka; torebka damska|Ihr Handy ist in der {Handtasche}.|👜
+der Geldbeutel|=|portfel; portmonetka|Ich habe meinen {Geldbeutel} mit dem ganzen Geld verloren.|👛
+der Bikini|+s|bikini|Am Strand trägt sie einen {Bikini}.|👙
+die Badehose|+n|kąpielówki|Zum Schwimmen braucht er eine {Badehose}.|🩳
+der Hausschuh|+e|kapeć; pantofel domowy|Zu Hause trage ich {Hausschuhe}.|
+die Krone|+n|korona|Der König trägt eine goldene {Krone}.|👑
+
 # cialo
 der Körper|=|ciało|Der {Körper} braucht genug Schlaf.|
 das Gesicht|+er|twarz|In der Menge sah ich viele bekannte {Gesichter}.|
@@ -111,6 +165,17 @@ die Apotheke|+n|apteka|In der {Apotheke} kaufe ich Hustensaft.|
 der Schmerz|+en|ból|Er klagt über starke {Schmerzen} im Knie.|
 untersuchen|r|badać; zbadać|Die Ärztin hat mich gründlich {untersucht}.|
 sich erholen|r|odpoczywać; odpocząć; wracać do zdrowia|Habt ihr euch im Urlaub gut {erholt}?|
+der Kopfschmerz|+en|ból głowy|Ich habe {Kopfschmerzen} und brauche eine Tablette.|🤕
+das Bauchweh|-|ból brzucha|Das Kind hat zu viel Eis gegessen und jetzt {Bauchweh}.|
+der Zahnarzt|Zahnärzte|dentysta; stomatolog|Mit Zahnschmerzen gehe ich zum {Zahnarzt}.|🦷
+der Patient|+en|pacjent|Die Ärztin untersucht den {Patienten}.|
+die Krankheit|+en|choroba|Grippe ist eine {Krankheit}.|
+die Gesundheit|-|zdrowie|Rauchen ist schlecht für die {Gesundheit}.|
+die Praxis|Praxen|gabinet lekarski; praktyka|Die {Praxis} von Doktor Klein ist heute geschlossen.|
+der Notfall|Notfälle|nagły przypadek; nagły wypadek|Im {Notfall} rufen Sie bitte 112 an.|
+fit||w formie; sprawny|Sie joggt jeden Tag und ist sehr {fit}.|
+weh||boli|Aua, mein Bein tut {weh}!|
+
 # ludzie
 der Enkel|=|wnuk|Die Oma liest ihren {Enkeln} ein Märchen vor.|
 die Tante|+n|ciocia; ciotka|Meine {Tante} ist die Schwester meines Vaters.|
@@ -130,6 +195,22 @@ einladen|lud ein, hat eingeladen|zapraszać; zaprosić|Sie hat alle Kollegen zur
 besuchen|r|odwiedzać; odwiedzić|Am Sonntag {besuchen} wir meine Tante.|
 ledig||nieżonaty; niezamężna; stanu wolnego; wolny|Sind Sie {ledig} oder verheiratet?|
 geschieden||rozwiedziony; rozwiedziona|Seine Eltern sind seit Jahren {geschieden}.|
+der Herr|+en|pan|Guten Tag, {Herr} Müller!|
+die Dame|+n|pani; dama|Die alte {Dame} wohnt im ersten Stock.|
+der Partner|=|partner|Sie wohnt mit ihrem {Partner} zusammen.|
+die Großmutter|Großmütter|babcia|Meine {Großmutter} ist die Mutter meines Vaters.|
+der Großvater|Großväter|dziadek|Mein {Großvater} ist der Vater meiner Mutter.|
+die Cousine|+n|kuzynka|Die Tochter meiner Tante ist meine {Cousine}.|
+das Ehepaar|+e|małżeństwo; para małżeńska|Das {Ehepaar} ist seit dreißig Jahren verheiratet.|
+das Mitglied|+er|członek|Der Verein hat zweihundert {Mitglieder}.|
+die Gruppe|+n|grupa|Wir lernen in einer kleinen {Gruppe}.|
+die Einladung|+en|zaproszenie|Vielen Dank für die {Einladung} zur Hochzeit!|💌
+der König|+e|król|Der {König} wohnt in einem Schloss.|🤴
+die Königin|+nen|królowa|Die {Königin} von England hieß Elisabeth.|👸
+gratulieren|r|gratulować; składać życzenia|Wir {gratulieren} dir zum Geburtstag!|
+duzen|r|mówić na ty; zwracać się na ty|Wollen wir uns {duzen}? Ich bin Tom.|
+der Star|+s|gwiazda; gwiazdor|Der {Star} gibt nach dem Konzert Autogramme.|
+
 # uczucia
 die Angst|Ängste|strach; lęk|Viele Kinder haben {Angst} vor der Dunkelheit.|😱
 die Freude|+n|radość|Vor lauter {Freude} sprang sie in die Luft.|
@@ -149,6 +230,18 @@ ruhig||spokojny; cichy; spokojnie; cicho|Wir wohnen in einer {ruhigen} Gegend.|
 nervös||zdenerwowany; nerwowy|Vor Prüfungen bin ich immer {nervös}.|
 langweilig||nudny; nudno|Der Film war so {langweilig}, dass ich einschlief.|🥱
 neugierig||ciekawski; ciekawy|{Neugierige} Nachbarn schauen ständig aus dem Fenster.|
+froh||zadowolony; wesoły|Ich bin {froh}, dass du da bist.|
+sympathisch||sympatyczny|Die neue Kollegin ist sehr {sympathisch}.|
+wütend||wściekły; rozzłoszczony|Der Chef ist {wütend} und schreit laut.|😡
+überrascht||zaskoczony|Sie war von der Party völlig {überrascht}.|😲
+verliebt||zakochany|Er ist in seine Nachbarin {verliebt}.|😍
+toll||świetny; super|Das war ein {toller} Abend, danke!|
+schlimm||zły; straszny|Keine Sorge, das ist nicht so {schlimm}.|
+schrecklich||okropny; straszny|Das Wetter im November ist {schrecklich}.|
+furchtbar||okropny; straszny|Die Musik ist {furchtbar}, mach sie aus!|
+wunderbar||cudowny; wspaniały|Der Urlaub war {wunderbar}.|
+interessant||interesujący; ciekawy|Das Buch ist so {interessant}, dass ich es zweimal gelesen habe.|
+
 # praca
 der Chef|+s|szef; kierownik|Mein {Chef} ist heute nicht im Büro.|
 der Kollege|+n|kolega z pracy; współpracownik|Mit meinen {Kollegen} gehe ich mittags essen.|
@@ -167,6 +260,22 @@ verkaufen|r|sprzedawać; sprzedać|Wir haben unser altes Auto {verkauft}.|
 sparen|r|oszczędzać; zaoszczędzić|Er {spart} auf ein neues Fahrrad.|🐷
 günstig||korzystny; niedrogi; korzystnie|Im Ausverkauf gibt es {günstige} Angebote.|
 pünktlich||punktualny; punktualnie|Der Zug ist ausnahmsweise {pünktlich}.|
+der Job|+s|praca|Neben dem Studium hat sie einen {Job} im Café.|
+die Ärztin|+nen|lekarka|Die {Ärztin} arbeitet im Krankenhaus.|👩‍⚕️
+der Ingenieur|+e|inżynier|Der {Ingenieur} plant eine neue Brücke.|
+der Mechaniker|=|mechanik|Der {Mechaniker} repariert mein Auto.|👨‍🔧
+die Krankenschwester|+n|pielęgniarka|Die {Krankenschwester} misst den Puls.|
+der Bäcker|=|piekarz|Der {Bäcker} steht um drei Uhr auf.|
+der Pilot|+en|pilot|Der {Pilot} fliegt nach New York.|👨‍✈️
+der Sänger|=|piosenkarz; śpiewak|Der {Sänger} steht mit dem Mikrofon auf der Bühne.|👨‍🎤
+der Feierabend|+e|fajrant; koniec pracy|Um fünf Uhr habe ich {Feierabend}.|
+die Kasse|+n|kasa|Bitte zahlen Sie an der {Kasse}.|
+die Kreditkarte|+n|karta kredytowa|Kann ich mit {Kreditkarte} bezahlen?|💳
+das Team|+s|zespół|Unser {Team} besteht aus fünf Personen.|
+das Praktikum|Praktika|praktyka; staż|Sie macht ein {Praktikum} bei einer Zeitung.|
+zahlen|r|płacić|Herr Ober, wir möchten bitte {zahlen}!|
+jobben|r|dorabiać|Im Sommer {jobbe} ich in einer Eisdiele.|
+
 # nauka
 die Prüfung|+en|egzamin|Sie hat die {Prüfung} bestanden.|
 der Fehler|=|błąd|Im Diktat waren nur zwei {Fehler}.|
@@ -187,6 +296,22 @@ wiederholen|r|powtarzać; powtórzyć|Könnten Sie die Frage bitte {wiederholen}
 rechnen|r|liczyć; obliczać|Mein Sohn kann schon bis hundert {rechnen}.|🧮
 schwierig||trudny|Chinesisch ist eine {schwierige} Sprache.|
 wichtig||ważny; istotny|Gesundheit ist das {Wichtigste} im Leben.|
+der Kurs|+e|kurs|Ich besuche einen {Kurs} für Deutsch.|
+das Papier|+e|papier|Zum Malen brauche ich ein Blatt {Papier}.|📄
+die Seite|+n|strona|Öffnet das Buch auf {Seite} zehn.|
+der Text|+e|tekst|Lesen Sie den {Text} und beantworten Sie die Fragen.|
+das Wörterbuch|Wörterbücher|słownik|Unbekannte Wörter suche ich im {Wörterbuch}.|📖
+der Test|+s|test; sprawdzian|Morgen schreiben wir einen {Test}.|
+die Grammatik|+en|gramatyka|Die deutsche {Grammatik} ist schwer, vor allem die Fälle.|
+die Mathematik|-|matematyka|In {Mathematik} rechnen wir viel.|➗
+die Geschichte|+n|historia; opowieść|In {Geschichte} lernen wir etwas über das Mittelalter.|
+die Hochschule|+n|szkoła wyższa; uczelnia|Nach dem Abitur will sie an einer {Hochschule} studieren.|
+das Semester|=|semestr|Das {Semester} beginnt im Oktober.|
+studieren|r|studiować|Sie {studiert} Medizin in Wien.|
+unterrichten|r|uczyć; nauczać|Frau Klein {unterrichtet} Mathe und Physik.|
+ankreuzen|r+an|zakreślić; zaznaczyć krzyżykiem|Bitte die richtige Antwort {ankreuzen}!|
+der Füller|=|pióro; pióro wieczne|Die Kinder schreiben mit dem {Füller}.|🖋️
+
 # podroze
 die Fahrkarte|+n|bilet|Haben Sie schon eine {Fahrkarte} gekauft?|🎫
 die Haltestelle|+n|przystanek|An der nächsten {Haltestelle} müssen wir aussteigen.|🚏
@@ -208,6 +333,26 @@ aussteigen|stieg aus, ist ausgestiegen|wysiadać; wysiąść|Am Hauptbahnhof mü
 umsteigen|stieg um, ist umgestiegen|przesiadać się; przesiąść się|In Hannover müssen wir {umsteigen}.|
 übernachten|r|nocować; przenocować|Wir haben in einer Jugendherberge {übernachtet}.|
 fremd||obcy; cudzy|In der neuen Stadt fühle ich mich noch {fremd}.|
+das Motorrad|Motorräder|motocykl; motor|Auf dem {Motorrad} muss man einen Helm tragen.|🏍️
+das Boot|+e|łódka; łódź|Wir fahren mit dem {Boot} über den See.|⛵
+der Lastwagen|=|ciężarówka|Der {Lastwagen} transportiert Möbel.|🚚
+der Roller|=|skuter; hulajnoga|Sie fährt mit dem {Roller} zur Schule.|🛵
+die Abfahrt|+en|odjazd; zjazd|Die {Abfahrt} des Zuges ist um 8 Uhr.|
+die Ankunft|Ankünfte|przyjazd; przylot; przybycie|Die {Ankunft} in Berlin ist um 12 Uhr.|
+der Abflug|Abflüge|odlot; wylot|Man soll zwei Stunden vor dem {Abflug} am Flughafen sein.|🛫
+der Tourist|+en|turysta|Im Sommer kommen viele {Touristen} in die Stadt.|
+die Ferien|pl|wakacje; ferie|In den {Ferien} haben die Kinder keine Schule.|
+der Campingplatz|Campingplätze|pole namiotowe; kemping|Wir stellen das Zelt auf dem {Campingplatz} auf.|🏕️
+das Doppelzimmer|=|pokój dwuosobowy|Ich möchte ein {Doppelzimmer} für mich und meine Frau.|
+das Einzelzimmer|=|pokój jednoosobowy|Ich reise allein und brauche ein {Einzelzimmer}.|
+die Rezeption|+en|recepcja|Den Schlüssel bekommen Sie an der {Rezeption}.|
+die Rückfahrt|+en|podróż powrotna; droga powrotna|Auf der {Rückfahrt} waren wir alle müde.|
+die Welt|+en|świat|Sie möchte um die {Welt} reisen.|🌍
+das Land|Länder|kraj; wieś; ląd|Deutschland ist ein {Land} in Europa.|
+die Hauptstadt|Hauptstädte|stolica|Berlin ist die {Hauptstadt} von Deutschland.|
+mitfahren|fuhr mit, ist mitgefahren|jechać razem; zabrać się|Wir haben noch Platz im Auto, willst du {mitfahren}?|
+losfahren|fuhr los, ist losgefahren|wyruszyć; odjechać|Wir müssen früh {losfahren}, sonst kommen wir in den Stau.|
+
 # miasto
 die Ecke|+n|róg; kąt|Der Bäcker ist gleich um die {Ecke}.|
 das Gebäude|=|budynek|Im Zentrum stehen viele moderne {Gebäude}.|🏢
@@ -224,6 +369,22 @@ das Feuer|=|ogień; pożar|Am Strand machten wir ein {Feuer}.|🔥
 der Friseur|+e|fryzjer|Ich gehe alle zwei Monate zum {Friseur}.|💇
 geschlossen||zamknięty; zamknięte|Montags ist das Museum {geschlossen}.|
 geöffnet||otwarty; otwarte|Die Apotheke ist bis 20 Uhr {geöffnet}.|
+das Zentrum|Zentren|centrum|Das Hotel liegt im {Zentrum} der Stadt.|
+das Stadion|Stadien|stadion|Das Fußballspiel findet im {Stadion} statt.|🏟️
+der Zoo|+s|zoo; ogród zoologiczny|Im {Zoo} sehen wir Löwen und Elefanten.|
+der Parkplatz|Parkplätze|parking; miejsce parkingowe|In der Stadt findet man kaum einen {Parkplatz}.|🅿️
+der Kiosk|+e|kiosk|Am {Kiosk} kaufe ich eine Zeitung.|
+die Buchhandlung|+en|księgarnia|In der {Buchhandlung} gibt es den neuen Roman.|
+die Drogerie|+n|drogeria|Shampoo kaufe ich in der {Drogerie}.|
+das Einkaufszentrum|Einkaufszentren|centrum handlowe; galeria handlowa|Im {Einkaufszentrum} gibt es achtzig Geschäfte.|
+die Adresse|+n|adres|Wie ist Ihre {Adresse}? – Gartenstraße 5.|
+die Postleitzahl|+en|kod pocztowy|Auf dem Brief fehlt die {Postleitzahl}.|
+der Verkehr|-|ruch; ruch uliczny|Am Morgen ist in der Stadt viel {Verkehr}.|
+das Schild|+er|znak; tabliczka; szyld|Auf dem {Schild} steht: „Eingang verboten“.|🪧
+der Bauernhof|Bauernhöfe|gospodarstwo; gospodarstwo rolne|Auf dem {Bauernhof} leben Kühe und Schweine.|
+die Nähe|-|bliskość; pobliże|In der {Nähe} gibt es einen Supermarkt.|
+gegenüber||naprzeciwko; naprzeciw|Die Bank ist direkt {gegenüber} dem Bahnhof.|
+
 # przyroda
 der Wald|Wälder|las|Im {Wald} ist es schön kühl.|🌲
 der Fluss|Flüsse|rzeka|Die Donau ist einer der längsten {Flüsse} Europas.|
@@ -248,6 +409,17 @@ regnen|r|padać|Gestern hat es den ganzen Tag {geregnet}.|☔
 schneien|r|padać śnieg; śnieżyć|In der Nacht hat es {geschneit}.|🌨️
 trocken||suchy; wytrawny; sucho|Die Wäsche ist endlich {trocken}.|
 nass||mokry; mokro|Ohne Schirm werden wir {nass}.|
+die Rose|+n|róża|Zum Valentinstag schenkt er ihr rote {Rosen}.|🌹
+die Tulpe|+n|tulipan|In Holland gibt es viele {Tulpen}.|🌷
+der Norden|-|północ|Hamburg liegt im {Norden} von Deutschland.|
+der Süden|-|południe|München liegt im {Süden} von Deutschland.|
+der Osten|-|wschód|Die Sonne geht im {Osten} auf.|
+der Westen|-|zachód|Die Sonne geht im {Westen} unter.|
+der Grad|+e|stopień|Heute sind es dreißig {Grad} im Schatten.|🌡️
+die Temperatur|+en|temperatura|Im Winter sinkt die {Temperatur} unter null.|
+das Holz|Hölzer|drewno|Der Tisch ist aus {Holz}.|🪵
+die Palme|+n|palma|Am Strand stehen hohe {Palmen}.|🌴
+
 # zwierzeta
 das Schaf|+e|owca|Der Hirte passt auf seine {Schafe} auf.|🐑
 die Ziege|+n|koza|Der Käse ist aus der Milch von {Ziegen}.|🐐
@@ -265,6 +437,19 @@ die Biene|+n|pszczoła|{Bienen} sammeln Nektar und machen Honig.|🐝
 die Spinne|+n|pająk|In der Ecke sitzt eine {Spinne} in ihrem Netz.|🕷️
 der Schmetterling|+e|motyl|Aus der Raupe wird ein {Schmetterling}.|🦋
 der Frosch|Frösche|żaba|Am Teich quaken die {Frösche}.|🐸
+der Tiger|=|tygrys|Der {Tiger} hat gelbes Fell mit schwarzen Streifen.|🐅
+die Giraffe|+n|żyrafa|Die {Giraffe} hat einen sehr langen Hals.|🦒
+das Zebra|+s|zebra|Das {Zebra} ist schwarz-weiß gestreift.|🦓
+der Delfin|+e|delfin|Der {Delfin} ist ein sehr kluges Meerestier.|🐬
+der Pinguin|+e|pingwin|Der {Pinguin} ist ein Vogel, kann aber nicht fliegen.|🐧
+der Papagei|+en|papuga|Der bunte {Papagei} kann sprechen.|🦜
+das Känguru|+s|kangur|In Australien leben {Kängurus}.|🦘
+der Panda|+s|panda|Der {Panda} frisst fast nur Bambus.|🐼
+das Küken|=|kurczątko; pisklę|Aus dem Ei kommt ein kleines {Küken}.|🐤
+der Hamster|=|chomik|Der {Hamster} läuft nachts in seinem Rad.|🐹
+das Kalb|Kälber|cielę|Die Kuh hat ein {Kalb} bekommen.|
+das Lamm|Lämmer|jagnię; baranek|Im Frühling bekommen die Schafe {Lämmer}.|
+
 # czas
 die Zeit|+en|czas|Ich habe heute leider keine {Zeit}.|⏳
 das Datum|Daten|data|Welches {Datum} haben wir heute?|
@@ -282,6 +467,31 @@ sofort||natychmiast; od razu|Kommen Sie bitte {sofort}, es ist ein Notfall!|
 endlich||wreszcie; w końcu; nareszcie|Nach drei Stunden sind wir {endlich} da!|
 beginnen|begann, hat begonnen|zaczynać; rozpoczynać; zacząć|Der Film hat schon {begonnen}.|
 dauern|r|trwać|Die Sitzung hat vier Stunden {gedauert}.|
+der Januar|+e|styczeń|Der erste Monat des Jahres heißt {Januar}.|
+der Februar|+e|luty|Der kürzeste Monat ist der {Februar}.|
+der März|+e|marzec|Im {März} beginnt der Frühling.|
+der April|+e|kwiecień|Nach dem März kommt der {April}.|
+der Mai|+e|maj|Am ersten {Mai} ist Tag der Arbeit.|
+der Juni|+s|czerwiec|Nach dem Mai kommt der {Juni}.|
+der Juli|+s|lipiec|Nach dem Juni kommt der {Juli}.|
+der August|+e|sierpień|Nach dem Juli kommt der {August}.|
+der September|=|wrzesień|Im {September} beginnt in Polen die Schule.|
+der Oktober|=|październik|Am 3. {Oktober} feiert Deutschland die Einheit.|
+der November|=|listopad|Nach dem Oktober kommt der {November}.|
+der Dezember|=|grudzień|Im {Dezember} feiern wir Weihnachten.|
+das Weihnachten|=|Boże Narodzenie; święta|Zu {Weihnachten} gibt es Geschenke unter dem Baum.|🎄
+das Ostern|=|Wielkanoc|Zu {Ostern} suchen die Kinder bunte Eier.|🐣
+das Silvester|=|sylwester|An {Silvester} gibt es um Mitternacht ein Feuerwerk.|🎆
+die Mitternacht|-|północ|Um {Mitternacht} beginnt ein neuer Tag.|🕛
+der Kalender|=|kalendarz|Ich schreibe den Termin in den {Kalender}.|📅
+die Jahreszeit|+en|pora roku|Der Sommer ist meine liebste {Jahreszeit}.|
+früher||dawniej; kiedyś; wcześniej|{Früher} gab es keine Handys.|
+zuerst||najpierw; na początku|{Zuerst} essen wir, dann gehen wir spazieren.|
+danach||potem; następnie|Wir essen und {danach} gehen wir ins Kino.|
+zuletzt||na końcu; ostatnio|Wer {zuletzt} lacht, lacht am besten.|
+wieder||znowu; znów; ponownie|Nach der Pause arbeiten wir {wieder}.|
+schon||już|Bist du {schon} fertig?|
+
 # wyglad
 bunt||kolorowy; barwny; kolorowo|Im Karneval tragen alle {bunte} Kostüme.|🌈
 hell||jasny; jasno|Im Sommer bleibt es lange {hell}.|
@@ -302,6 +512,12 @@ hoch||wysoki; wysoko|Die Zugspitze ist fast 3000 Meter {hoch}.|
 leer||pusty; pusto|Der Kühlschrank ist {leer}, wir müssen einkaufen.|
 voll||pełny; pełen|Der Bus war so {voll}, dass wir stehen mussten.|
 kaputt||zepsuty; popsuty|Der Fernseher ist {kaputt}, das Bild ist schwarz.|
+orange||pomarańczowy|Die Karotte ist {orange}.|
+türkis||turkusowy|Das Wasser in der Karibik ist {türkis}.|
+das Kleidungsstück|+e|część garderoby; ubranie|Eine Jacke ist ein {Kleidungsstück}.|
+modern||nowoczesny|Die Wohnung ist neu und sehr {modern}.|
+dreckig||brudny|Nach dem Spiel waren die Schuhe ganz {dreckig}.|
+
 # wolny
 das Hobby|+s|hobby; zainteresowanie|Zu meinen {Hobbys} gehört Fotografieren.|
 der Ball|Bälle|piłka; bal|Der Torwart hält den {Ball}.|⚽
@@ -322,6 +538,19 @@ gewinnen|gewann, hat gewonnen|wygrywać; wygrać; zyskać|Er hat im Lotto {gewon
 verlieren|verlor, hat verloren|gubić; przegrywać; stracić; zgubić; przegrać|Ich habe meinen Schlüssel {verloren}.|
 feiern|r|świętować; obchodzić|Silvester haben wir mit Freunden {gefeiert}.|🎉
 sammeln|r|zbierać; zebrać; kolekcjonować|Mein Opa {sammelt} Briefmarken.|
+das Tennis|-|tenis|Zum {Tennis} braucht man einen Schläger.|🎾
+der Basketball|Basketbälle|koszykówka; piłka do kosza|Beim {Basketball} sind große Spieler im Vorteil.|🏀
+der Ski|Skier|narta; narty|Im Winter fahren wir in den Alpen {Ski}.|🎿
+die Kamera|+s|aparat; kamera|Die Touristin hat eine {Kamera} um den Hals.|📷
+das Instrument|+e|instrument|Spielst du ein {Instrument}? – Ja, Klavier.|
+das Schach|-|szachy|Beim {Schach} muss man den König schützen.|♟️
+das Tor|+e|gol; bramka; brama|Der Stürmer hat zwei {Tore} geschossen.|🥅
+der Spieler|=|gracz; zawodnik|In einer Fußballmannschaft sind elf {Spieler}.|
+das Picknick|+s|piknik|Bei schönem Wetter machen wir ein {Picknick} im Park.|🧺
+der Luftballon|+s|balon; balonik|Zum Geburtstag hängen wir bunte {Luftballons} auf.|🎈
+joggen|r|biegać; uprawiać jogging|Morgens {jogge} ich im Park.|🏃
+spazieren gehen||spacerować; iść na spacer|Sonntags gehen wir gern im Wald {spazieren}.|
+
 # technologia
 der Rechner|=|komputer; kalkulator|Mein {Rechner} ist abgestürzt.|💻
 der Bildschirm|+e|ekran; monitor|Ich sitze den ganzen Tag vor dem {Bildschirm}.|🖥️
@@ -333,6 +562,15 @@ anrufen|rief an, hat angerufen|dzwonić; zadzwonić|Ich wollte dich gestern {anr
 schicken|r|wysyłać; wysłać; posyłać|Hast du die Mail schon {geschickt}?|
 fernsehen|sah fern, hat ferngesehen|oglądać telewizję|Gestern haben wir den ganzen Abend {ferngesehen}.|
 benutzen|r|używać; użyć; korzystać|Darf ich kurz dein Handy {benutzen}?|
+die E-Mail|+s|e-mail; mail|Ich schreibe dem Chef eine {E-Mail}.|📧
+das Internet|-|internet|Ich suche die Adresse im {Internet}.|
+die Telefonnummer|+n|numer telefonu|Gibst du mir deine {Telefonnummer}? Ich rufe dich an.|
+die Batterie|+n|bateria|Die {Batterie} der Uhr ist leer.|🔋
+der/das Laptop|+s|laptop|Im Zug arbeite ich am {Laptop}.|💻
+mailen|r|wysłać mailem; mailować|Ich {maile} dir morgen die Fotos.|
+telefonieren|r|rozmawiać przez telefon; telefonować|Sie {telefoniert} jeden Abend mit ihrer Mutter.|
+fotografieren|r|fotografować; robić zdjęcia|Im Museum darf man nicht {fotografieren}.|
+
 # codziennosc
 einkaufen|r+ein|robić zakupy; zrobić zakupy|Samstags gehen wir immer {einkaufen}.|🛒
 duschen|r|brać prysznic; wziąć prysznic|Nach dem Sport muss ich erst mal {duschen}.|🚿
@@ -353,6 +591,20 @@ zeigen|r|pokazywać; pokazać|Kannst du mir deine Fotos {zeigen}?|👉
 werfen|warf, hat geworfen|rzucać; rzucić|Er hat den Ball über den Zaun {geworfen}.|
 fehlen|r|brakować|In der Kasse {fehlen} zehn Euro.|
 bekommen|bekam, hat bekommen|dostawać; dostać; otrzymać; otrzymywać|Zum Geburtstag habe ich ein Fahrrad {bekommen}.|
+die Hausarbeit|+en|prace domowe; praca domowa|Putzen und Waschen sind {Hausarbeit}.|
+baden|r|kąpać się; kąpać|Im Sommer {baden} wir im See.|🛀
+mitkommen|kam mit, ist mitgekommen|iść razem; pójść razem|Wir gehen ins Kino. Willst du {mitkommen}?|
+zumachen|r+zu|zamknąć; zamykać|Es ist kalt, kannst du das Fenster {zumachen}?|
+aufmachen|r+auf|otworzyć; otwierać|Es klingelt, kannst du die Tür {aufmachen}?|
+schließen|schloss, hat geschlossen|zamykać; zamknąć|Bitte {schließen} Sie die Tür!|
+weggehen|ging weg, ist weggegangen|wyjść; odejść|Am Samstag wollen wir abends {weggehen}.|
+zurückkommen|kam zurück, ist zurückgekommen|wrócić; wracać|Wann kannst du aus dem Urlaub {zurückkommen}?|
+sich ausruhen|r+aus|odpocząć; odpoczywać|Nach der Arbeit muss ich mich {ausruhen}.|
+dürfen|durfte, hat gedurft|móc; mieć pozwolenie; wolno|Hier {dürfen} Sie nicht rauchen.|
+müssen|musste, hat gemusst|musieć|Ich bin krank und {muss} im Bett bleiben.|
+können|konnte, hat gekonnt|móc; umieć; potrafić|Vögel {können} fliegen.|
+sollen|sollte, hat gesollt|mieć powinność; mieć; powinien|Der Arzt sagt, du {sollst} viel trinken.|
+
 # komunikacja
 die Meinung|+en|opinia; zdanie|Meiner {Meinung} nach ist der Film zu lang.|
 die Idee|+n|pomysł; idea|Du hast immer so gute {Ideen}!|💡
@@ -369,3 +621,25 @@ möglich||możliwy; możliwe|Kommen Sie so schnell wie {möglich}!|
 wahr||prawdziwy|Der Film beruht auf einer {wahren} Geschichte.|
 laut||głośny; głośno|Die Musik ist zu {laut}, mach sie leiser!|🔊
 leise||cichy; cicho|Sei bitte {leise}, das Baby schläft.|🤫
+der Dialog|+e|dialog|Hören Sie den {Dialog} zwischen Anna und Tom.|
+die Information|+en|informacja|Weitere {Informationen} finden Sie auf der Website.|
+das Problem|+e|problem|Kein {Problem}, ich helfe dir gern.|
+warum||dlaczego; czemu|{Warum} kommst du so spät? – Weil der Bus nicht kam.|
+vielen Dank||dziękuję bardzo; wielkie dzięki|Vielen {Dank} für deine Hilfe!|
+zusammen||razem|Wir wohnen seit einem Jahr {zusammen}.|
+besonders||szczególnie; zwłaszcza|Ich esse gern Obst, {besonders} Äpfel.|
+auch||też; także; również|Ich komme aus Polen. – Ich {auch}!|
+genau||dokładnie; dokładny|Es ist {genau} zwölf Uhr.|
+sehr||bardzo|Der Kaffee ist {sehr} heiß.|
+nur||tylko|Ich habe {nur} fünf Euro dabei.|
+vorstellen|r+vor|przedstawić; przedstawiać|Darf ich dir meine Frau {vorstellen}?|
+wünschen|r|życzyć|Ich {wünsche} dir alles Gute zum Geburtstag!|
+
+# zwroty
+zu Hause||w domu|Heute bleibe ich den ganzen Tag zu {Hause}.|
+nach Hause||do domu|Ich bin müde und gehe nach {Hause}.|
+Guten Appetit||smacznego|Das Essen ist fertig. Guten {Appetit}!|
+zum Beispiel||na przykład|Ich mag Obst, zum {Beispiel} Äpfel.|
+Hunger haben||być głodnym|Wann essen wir? Ich habe großen {Hunger}!|
+es eilig haben||spieszyć się|Ich kann nicht warten, ich habe es {eilig}.|
+Glück haben||mieć szczęście|Wir hatten {Glück} mit dem Wetter: nur Sonne!|🍀

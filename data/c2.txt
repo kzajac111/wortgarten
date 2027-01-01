@@ -7,6 +7,12 @@ erlesen||wyborny; wyszukany; wykwintny|Zum Dinner gab es {erlesene} Weine.|🍷
 opulent||wystawny; obfity; suty|Das {opulente} Festmahl umfasste zwölf Gänge.|
 süffig||łatwo wchodzący; przyjemny w smaku; smaczny|Das {süffige} Bier verleitet zum Weitertrinken.|🍺
 schal||zwietrzały; mdły; pusty|Das Bier vom Vortag schmeckt {schal}.|
+der Hochgenuss|Hochgenüsse|prawdziwa rozkosz; uczta|Der alte Burgunder war ein {Hochgenuss}.|
+das Gelüst|+e|zachcianka; chętka|Nachts überkam sie ein {Gelüst} nach Schokolade.|
+kulinarisch||kulinarny|Lyon ist das {kulinarische} Zentrum Frankreichs.|
+frugal||skromny; prosty|Die Mönche nehmen ein {frugales} Mahl zu sich.|
+die Ingredienz|+en|składnik; ingrediencja|Die geheime {Ingredienz} verrät der Koch nicht.|
+
 # dom
 das Domizil|+e|siedziba; rezydencja; miejsce zamieszkania|Am Comer See hat der Star sein {Domizil}.|
 das Kleinod|+e|klejnot; perełka|Die kleine Barockkirche ist ein architektonisches {Kleinod}.|💎
@@ -15,6 +21,11 @@ der Zwinger|=|kojec; międzymurze|Der Wachhund lebt in einem {Zwinger}.|
 nisten|r|gnieździć się; zakładać gniazdo|Unter unserem Dach {nisten} Schwalben.|🪺
 feudal||luksusowy; wystawny; feudalny|Sie residieren in einer {feudalen} Villa mit Seeblick.|
 verwahrlost||zaniedbany; zapuszczony|Das {verwahrloste} Haus steht seit Jahren leer.|🏚️
+das Interieur|+s|wnętrze; wystrój wnętrza|Das {Interieur} der Villa ist im Jugendstil gehalten.|
+das Gemach|Gemächer|komnata|Die Königin zog sich in ihre {Gemächer} zurück.|
+residieren|r|rezydować|Der Botschafter {residiert} in einer Villa.|
+spartanisch||spartański; surowy|Das Zimmer ist {spartanisch} eingerichtet: Bett, Tisch, Stuhl.|
+
 # ubrania
 der Zwirn|+e|nić; nici|Der Schneider näht den Knopf mit starkem {Zwirn} an.|🧵
 der Firlefanz|-|błahostki; świecidełka; zbędne ozdoby|Ich mag schlichte Kleider ohne {Firlefanz}.|
@@ -22,6 +33,12 @@ sich herausputzen|r+heraus|stroić się; wystroić się|Für den Opernball hat s
 mondän||światowy; wytworny|In St. Moritz trifft sich die {mondäne} Gesellschaft.|
 adrett||schludny; czysty i zadbany; zadbany|In seiner {adretten} Uniform machte er einen guten Eindruck.|
 fadenscheinig||marny; wytarty; nieprzekonujący|Er kam mit einer {fadenscheinigen} Ausrede.|
+der Ornat|+e|szaty liturgiczne; strój urzędowy|Der Bischof erschien in vollem {Ornat}.|
+der Zierrat|+e|ozdoba; ozdobnik|Die Uniform ist frei von jedem {Zierrat}.|
+die Livree|+n|liberia|Der Diener trägt eine {Livree}.|
+extravagant||ekstrawagancki|Ihr Hut war wie immer {extravagant}.|
+salopp||swobodny; niedbały|In {salopper} Kleidung erschien er beim Empfang.|
+
 # cialo
 das Siechtum|-|długotrwała choroba; niemoc; charłactwo|Nach langem {Siechtum} starb der alte Graf.|
 das Zipperlein|=|drobna dolegliwość; podagra|Im Alter plagt einen jedes {Zipperlein}.|
@@ -32,6 +49,18 @@ siechen|r|chorować przewlekle; marnieć|Jahrelang {siechte} der Kranke im Spita
 kerngesund||zdrowy jak ryba; zdrowy jak koń|Der Arzt sagt, ich bin {kerngesund}.|
 ausgemergelt||wychudzony; wyniszczony; wycieńczony|Die {ausgemergelten} Pferde konnten kaum stehen.|
 somnambul||somnambuliczny; lunatyczny|Wie in {somnambuler} Trance ging sie durchs Haus.|
+die Agonie|+n|agonia|Der Patient lag bereits in {Agonie}.|
+die Rekonvaleszenz|-|rekonwalescencja|In der {Rekonvaleszenz} las sie viel.|
+die Lethargie|-|letarg; apatia|Er versank in {Lethargie} und verließ das Bett nicht mehr.|
+die Physiognomie|+n|fizjonomia; rysy twarzy|Seine {Physiognomie} erinnert an einen Adler.|
+das Placebo|+s|placebo|Die Hälfte der Patienten bekam nur ein {Placebo}.|
+letal||śmiertelny; letalny|Die Dosis war {letal}.|
+virulent||zjadliwy; wirulentny|Das Virus ist hoch {virulent}.|
+vital||żywotny; witalny|Mit neunzig ist sie noch erstaunlich {vital}.|
+entschlafen|entschlief, ist entschlafen|odejść; zasnąć na wieki|Unsere liebe Großmutter ist sanft {entschlafen}.|
+dahinvegetieren|r+dahin|wegetować|Ohne Hilfe müssen die Kranken {dahinvegetieren}.|
+hypochondrisch||hipochondryczny|Der {hypochondrische} Patient vermutet hinter jedem Husten Krebs.|
+
 # ludzie
 der Zeitgeist|-|duch czasu; duch epoki|Das Lied trifft genau den {Zeitgeist} der Achtziger.|
 das Faktotum|+s|człowiek od wszystkiego; totumfacki|Der Hausmeister ist das {Faktotum} der Schule.|
@@ -49,6 +78,29 @@ umgarnen|r|omotać; usidlać; kokietować|Mit Komplimenten versuchte er, sie zu 
 brüskieren|r|afrontować; obrazić; urazić|Mit seiner Absage {brüskierte} er den Gastgeber.|
 verprellen|r|zrazić; zrażać; zniechęcić|Mit den hohen Preisen hat der Laden seine Kunden {verprellt}.|
 leutselig||przystępny; życzliwy; jowialny|Der {leutselige} Fürst plauderte mit den Bauern.|
+der Parvenü|+s|parweniusz; nuworysz|Der alte Adel verachtete den reichen {Parvenü}.|
+der Misanthrop|+en|mizantrop|Als {Misanthrop} meidet er jede Gesellschaft.|
+der Philanthrop|+en|filantrop|Der {Philanthrop} spendete sein Vermögen.|
+der Antipode|+n|antypoda; przeciwieństwo|In der Politik waren die beiden {Antipoden}.|
+der Adept|+en|adept; uczeń|Der junge {Adept} folgte seinem Meister überallhin.|
+der Apologet|+en|apologeta; obrońca|Er gilt als {Apologet} des freien Marktes.|
+der Epigone|+n|epigon; naśladowca|Nach Goethe kamen viele {Epigonen}.|
+die Entourage|+n|świta; otoczenie|Der Rapper kam mit seiner {Entourage}.|
+die Kamarilla|Kamarillen|kamaryla; klika|Eine {Kamarilla} von Beratern lenkte den alten König.|
+der Scharlatan|+e|szarlatan|Der angebliche Wunderheiler war ein {Scharlatan}.|
+der Lebemann|Lebemänner|bon vivant; hulaka|Der reiche {Lebemann} verprasste sein Erbe in Monaco.|
+der Griesgram|+e|zrzęda; ponurak|Der alte {Griesgram} schimpft über alles.|
+der Haudegen|=|zabijaka; stary wiarus|Der alte {Haudegen} erzählte von seinen Schlachten.|
+der Spießbürger|=|mieszczuch; filister|Hinter den Gardinen beobachtet der {Spießbürger} die Nachbarn.|
+der Taugenichts|+e|nicpoń; próżniak|Sein Vater nannte ihn einen {Taugenichts}.|
+der Wendehals|Wendehälse|chorągiewka na wietrze; koniunkturalista|Nach 1989 wurde mancher {Wendehals} zum Demokraten.|
+die Mesalliance|+n|mezalians|Die Heirat mit der Magd galt als {Mesalliance}.|
+antichambrieren|r|antyszambrować; zabiegać o względy|Jahrelang {antichambrierte} er beim Minister.|
+brüsk||szorstki; obcesowy|Sie wies ihn {brüsk} zurück.|
+devot||uniżony; służalczy|Der Kellner verbeugte sich {devot}.|
+jovial||jowialny|Der Chef klopfte ihm {jovial} auf die Schulter.|
+servil||służalczy; serwilistyczny|Sein {serviles} Verhalten gegenüber dem Chef ist peinlich.|
+
 # uczucia
 die Schwermut|-|melancholia; przygnębienie; smutek|Im grauen Herbst überkam ihn tiefe {Schwermut}.|
 der Weltschmerz|-|ból istnienia; weltschmerz|Die Romantiker litten am {Weltschmerz}.|
@@ -71,6 +123,36 @@ verwegen||śmiały; zuchwały; brawurowy|Ein {verwegener} Pirat enterte das Schi
 griesgrämig||zrzędliwy; gderliwy; ponury|Der {griesgrämige} Alte schimpft über alles und jeden.|
 süffisant||pełen samozadowolenia; ironicznie; kpiący|Mit einem {süffisanten} Lächeln genoss er meine Blamage.|😏
 phlegmatisch||flegmatyczny; flegmatycznie|Mein {phlegmatischer} Bruder lässt sich durch nichts antreiben.|🦥
+die Melancholie|+n|melancholia|Im Herbst überkommt ihn {Melancholie}.|
+die Euphorie|+n|euforia|Nach dem Sieg herrschte {Euphorie} im ganzen Land.|
+die Apathie|+n|apatia|Nach dem Verlust versank er in {Apathie}.|
+die Indifferenz|-|indyferencja; obojętność|Die {Indifferenz} der Wähler bereitet den Parteien Sorgen.|
+das Ressentiment|+s|uraza; resentyment|Der Redner schürt {Ressentiments} gegen Fremde.|
+die Contenance|-|zimna krew; opanowanie|Trotz der Beleidigung bewahrte sie die {Contenance}.|
+die Larmoyanz|-|płaczliwość; ckliwość|Der Kritiker wirft dem Roman {Larmoyanz} vor.|
+die Niedertracht|-|podłość; nikczemność|Dieser Verrat zeugt von {Niedertracht}.|
+die Zwietracht|-|niezgoda|Sie säte {Zwietracht} zwischen den Brüdern.|
+die Drangsal|+e|udręka; utrapienie|Im Krieg litt das Volk große {Drangsal}.|
+das Ungemach|-|przykrość; kłopot|Dem Minister droht weiteres {Ungemach}.|
+die Verzückung|+en|zachwyt; ekstaza|Beim Anblick des Gemäldes geriet er in {Verzückung}.|
+lechzen|r|być spragnionym; łaknąć|Das Publikum {lechzt} nach Sensationen.|
+schwelgen|r|rozkoszować się; pławić się|Die alten Freunde {schwelgen} in Erinnerungen.|
+vergrämen|r|zrazić; zniechęcić|Mit der Preiserhöhung hat er seine Kunden {vergrämt}.|
+betören|r|oczarować; uwieść|Ihr Parfüm {betörte} alle Männer.|
+entzücken|r|zachwycać; oczarować|Das Ballett {entzückte} das Publikum.|
+zermürben|r|wykończyć psychicznie; nękać|Das lange Warten hat sie {zermürbt}.|
+wehklagen|r|lamentować; biadać|Laut {wehklagend} folgten die Frauen dem Sarg.|
+larmoyant||płaczliwy; ckliwy|Der Film ist leider arg {larmoyant}.|
+cholerisch||choleryczny|Der {cholerische} Chef brüllt wegen jeder Kleinigkeit.|
+melancholisch||melancholijny|Der Herbst stimmt sie {melancholisch}.|
+lethargisch||ospały; apatyczny|Die Hitze macht alle {lethargisch}.|
+infam||podły; niegodziwy|Das ist eine {infame} Lüge!|
+perfide||perfidny|Der Plan der Betrüger war {perfide}.|
+kapriziös||kapryśny|Die {kapriziöse} Diva verlangte weiße Orchideen.|
+lasziv||lubieżny; zmysłowy|Mit {lasziver} Stimme sang sie das Chanson.|
+stoisch||stoicki|{Stoisch} ertrug er die Beschimpfungen.|
+unwirsch||opryskliwy; gburowaty|„Was wollen Sie?“, fragte der Pförtner {unwirsch}.|
+
 # praca
 die Pfründe|+n|synekura; ciepła posadka|Der Posten im Aufsichtsrat gilt als lukrative {Pfründe}.|
 die Ägide|+n|egida; kierownictwo|Unter der {Ägide} des neuen Direktors blühte das Museum auf.|
@@ -85,6 +167,20 @@ pekuniär||pieniężny; finansowy; finansowo|Aus {pekuniären} Gründen musste e
 säumig||zalegający; opieszały|{Säumige} Zahler bekommen eine Mahnung.|
 versiert||biegły; wprawny; doświadczony|Sie ist eine {versierte} Programmiererin.|
 obsolet||przestarzały; nieaktualny; zbędny|Durch das Smartphone wurde die Telefonzelle {obsolet}.|
+die Akribie|-|drobiazgowość; akrybia|Mit {Akribie} restauriert sie das Gemälde.|
+die Sinekure|+n|synekura|Der Posten im Aufsichtsrat ist eine {Sinekure}.|
+das Salär|+e|uposażenie; pensja|Der Trainer bezieht ein fürstliches {Salär}.|
+die Apanage|+n|apanaż|Der Prinz lebt von seiner {Apanage}.|
+die Konkursmasse|+n|masa upadłościowa|Die Maschinen gehören zur {Konkursmasse}.|
+die Valuta|Valuten|waluta obca; waluta|Der Händler akzeptiert jede {Valuta}.|
+die Prosperität|-|prosperita; dobrobyt|Die Reform führte zu Wachstum und {Prosperität}.|
+monetär||monetarny|Die {monetären} Folgen der Krise sind gravierend.|
+solvent||wypłacalny|Der Vermieter sucht einen {solventen} Mieter.|
+lancieren|r|wylansować; wprowadzić na rynek|Der Konzern {lancierte} ein neues Parfüm.|
+prosperieren|r|prosperować|Das kleine Unternehmen {prosperiert}.|
+reüssieren|r|odnieść sukces|Als Schauspieler konnte er nie {reüssieren}.|
+akkreditieren|r|akredytować|Die Journalistin ist beim Bundestag {akkreditiert}.|
+
 # nauka
 die Koinzidenz|+en|zbieżność; koincydencja|Die {Koinzidenz} der beiden Ereignisse ist verdächtig.|
 die Quintessenz|+en|kwintesencja; istota|Die {Quintessenz} des Buches passt in einen Satz.|
@@ -103,6 +199,31 @@ eklatant||rażący; jaskrawy|Das ist ein {eklatanter} Verstoß gegen die Regeln.
 empirisch||empiryczny; empirycznie|Die These wurde durch {empirische} Daten belegt.|
 hanebüchen||niesłychany; skandaliczny; horrendalny|So ein {hanebüchener} Unsinn steht in keinem seriösen Buch!|
 evident||ewidentny; oczywisty|Der Zusammenhang zwischen Rauchen und Krebs ist {evident}.|
+die Ambiguität|+en|wieloznaczność; dwuznaczność|Die {Ambiguität} des Gedichts reizt die Interpreten.|
+das Axiom|+e|aksjomat|Aus wenigen {Axiomen} leitet er die ganze Theorie ab.|
+die Antithese|+n|antyteza|Auf die These folgt die {Antithese}.|
+das Konglomerat|+e|konglomerat; zlepek|Der Text ist ein {Konglomerat} aus Zitaten.|
+das Kompendium|Kompendien|kompendium|Das Buch ist ein {Kompendium} der Kunstgeschichte.|
+das Plagiat|+e|plagiat|Seine Doktorarbeit war ein {Plagiat}.|
+die Kausalität|+en|przyczynowość|Korrelation bedeutet noch keine {Kausalität}.|
+die Empirie|-|empiria|Der Theorie fehlt die Stütze der {Empirie}.|
+der Duktus|-|styl; charakter pisma|Der feierliche {Duktus} seiner Rede wirkte altmodisch.|
+die Lesart|+en|interpretacja; odczytanie|Nach dieser {Lesart} ist der Held ein Opfer.|
+verifizieren|r|weryfikować; zweryfikować|Die Hypothese wurde im Labor {verifiziert}.|
+falsifizieren|r|falsyfikować; obalić|Popper sagt, eine Theorie muss man {falsifizieren} können.|
+extrapolieren|r|ekstrapolować|Aus den Daten kann man den Trend {extrapolieren}.|
+deduzieren|r|dedukować|Holmes {deduziert} den Täter aus winzigen Spuren.|
+exemplifizieren|r|zilustrować przykładem; egzemplifikować|Der Autor {exemplifiziert} seine These an drei Fällen.|
+inhärent||nieodłączny; inherentny|Das Risiko ist dem System {inhärent}.|
+immanent||immanentny|Der Widerspruch ist dem Werk {immanent}.|
+redundant||zbędny; redundantny|Der zweite Absatz ist {redundant} und kann weg.|
+esoterisch||ezoteryczny|In dem Laden gibt es {esoterische} Bücher und Kristalle.|
+profund||gruntowny; głęboki|Sie besitzt {profunde} Kenntnisse der Antike.|
+eloquent||elokwentny|Der {eloquente} Anwalt überzeugte alle.|
+intrinsisch||wewnętrzny; samoistny|Kinder lernen aus {intrinsischer} Motivation.|
+kongruent||przystający; zgodny|Die beiden Dreiecke sind {kongruent}.|
+marginal||marginalny|Der Unterschied ist nur {marginal}.|
+
 # podroze
 die Odyssee|+n|odyseja; tułaczka|Die Rückreise wurde zu einer {Odyssee} mit fünf Umstiegen.|
 das Refugium|Refugien|azyl; schronienie; ostoja|Die Berghütte ist sein {Refugium} vom Stress.|
@@ -112,6 +233,13 @@ flanieren|rs|przechadzać się; spacerować; flanować|Am Abend sind wir über d
 pilgern|rs|pielgrzymować|Jedes Jahr {pilgern} Tausende nach Santiago.|
 gen||ku; w kierunku|Die Karawane zog {gen} Osten.|
 unwegsam||trudno dostępny; nieprzebyty; bezdrożny|Durch {unwegsames} Gelände kommt man nur zu Fuß.|
+das Vehikel|=|wehikuł; środek|Mit einem klapprigen {Vehikel} kam er angefahren.|
+die Exkursion|+en|wycieczka naukowa|Die Geologen machten eine {Exkursion} zum Vulkan.|
+der Globetrotter|=|globtroter; obieżyświat|Der {Globetrotter} war schon in hundert Ländern.|🌏
+das Exil|+e|wygnanie; emigracja|Thomas Mann lebte im {Exil} in Kalifornien.|
+vagabundieren|r|włóczyć się; wagabundować|Jahrelang {vagabundierte} er durch Südamerika.|
+unwirtlich||niegościnny; nieprzyjazny|In dieser {unwirtlichen} Gegend wächst kaum etwas.|
+
 # miasto
 der Moloch|+e|moloch|Mexiko-Stadt gilt als {Moloch} mit Millionen Einwohnern.|
 das Gewimmel|-|mrowie; rojowisko|Im {Gewimmel} des Basars verlor ich die Orientierung.|
@@ -120,6 +248,14 @@ die Urbanität|-|miejskość; wielkomiejskość|Cafés und Theater verleihen dem
 das Flair|-|klimat; atmosfera; urok|Die Altstadt hat ein mediterranes {Flair}.|
 pittoresk||malowniczy; malowniczo|Touristen fotografieren die {pittoresken} Fachwerkhäuser.|
 mäandern|mäanderte, hat mäandert|meandrować; wić się|Der Fluss {mäandert} durch das Tal.|
+die Metropole|+n|metropolia|Die {Metropole} zieht Künstler aus aller Welt an.|🌆
+das Portal|+e|portal; brama|Das gotische {Portal} der Kathedrale ist reich verziert.|
+die Gentrifizierung|-|gentryfikacja|Durch {Gentrifizierung} werden arme Mieter verdrängt.|
+das Trottoir|+s|trotuar; chodnik|In der Schweiz sagt man {Trottoir} statt Gehweg.|
+der Boulevard|+s|bulwar|Auf dem {Boulevard} flanieren elegante Paare.|
+sakral||sakralny|Der Dom ist ein Meisterwerk {sakraler} Baukunst.|
+profan||świecki; przyziemny|Aus der Kirche wurde ein ganz {profanes} Kaufhaus.|
+
 # przyroda
 die Flora|Floren|flora; roślinność|Die alpine {Flora} ist streng geschützt.|🏔️
 das Firmament|+e|firmament; sklepienie niebieskie|Am {Firmament} funkeln die Sterne.|🌌
@@ -133,6 +269,21 @@ verdorren|rs|usychać; uschnąć; wyschnąć|Ohne Regen sind die Felder {verdorr
 lodern|r|płonąć; buchać płomieniem|Die Flammen {lodern} meterhoch.|🔥
 sengend||palący; prażący; skwarny|In der {sengenden} Mittagshitze blieb alles im Haus.|☀️
 klirrend||siarczysty; trzaskający|Draußen herrscht {klirrende} Kälte.|🥶
+die Kaskade|+n|kaskada|Das Wasser stürzt in {Kaskaden} ins Tal.|
+die Erosion|+en|erozja|Die {Erosion} trägt den Boden ab.|
+die Aue|+n|łęg; błonie|In der {Aue} am Fluss nisten Störche.|
+der Hain|+e|gaj|Im heiligen {Hain} verehrten die Germanen ihre Götter.|
+das Gestade|=|brzeg; wybrzeże|Odysseus erreichte fremde {Gestade}.|
+der Äther|-|eter; niebiosa|Seine Stimme ging über den {Äther}.|
+die Schwüle|-|duchota; parność|Vor dem Gewitter lag drückende {Schwüle} über der Stadt.|
+das Zwielicht|-|półmrok; szarówka|Im {Zwielicht} erkannte er die Gestalt nicht.|
+verebben|rs|cichnąć; zanikać|Der Applaus {verebbte} langsam.|
+sich lichten|r|przerzedzać się; rozwiewać się|Der Nebel {lichtet} sich.|
+tosen|r|huczeć; szaleć|Der Wasserfall {tost} in der Tiefe.|
+sich umwölken|r|zachmurzyć się; spochmurnieć|Seine Stirn {umwölkte} sich.|
+arid||suchy; aridowy|Das {aride} Klima lässt nur Kakteen wachsen.|
+archaisch||archaiczny|Die {archaische} Landschaft Islands fasziniert ihn.|
+
 # zwierzeta
 das Getier|-|zwierzęta; stworzenia; robactwo|Im Terrarium krabbelt allerlei {Getier}.|
 der Lindwurm|Lindwürmer|smok; żmij|Der Ritter besiegte den {Lindwurm}.|🐉
@@ -141,6 +292,17 @@ das Kerbtier|+e|owad|Ein Insekt nennt man auch {Kerbtier}.|🪲
 zirpen|r|cykać; ćwierkać|An Sommerabenden {zirpen} die Grillen.|🦗
 gurren|r|gruchać|Auf dem Dach {gurren} die Tauben.|🕊️
 possierlich||ucieszny; pocieszny|Kinder lieben die {possierlichen} Äffchen.|🐒
+die Kreatur|+en|stworzenie; kreatura|Jede {Kreatur} verdient Respekt.|
+das Federvieh|-|drób; ptactwo domowe|Im Hof gackert das {Federvieh}.|
+der Gaul|Gäule|szkapa; koń|Einem geschenkten {Gaul} schaut man nicht ins Maul.|
+das Ross|+e|rumak|Der Ritter saß hoch zu {Ross}.|
+die Mähre|+n|szkapa; chabeta|Die alte {Mähre} zog mühsam den Karren.|
+der Parasit|+en|pasożyt|Der Bandwurm ist ein {Parasit}.|
+die Symbiose|+n|symbioza|Clownfisch und Seeanemone leben in {Symbiose}.|
+domestizieren|r|udomowić|Der Mensch hat den Wolf {domestiziert}.|
+endemisch||endemiczny|Die Lemuren sind auf Madagaskar {endemisch}.|
+röhren|r|ryczeć|Im Herbst {röhren} die Hirsche.|
+
 # czas
 die Zäsur|+en|cezura; przełom|Der Mauerfall war eine historische {Zäsur}.|
 das Intermezzo|+s|intermezzo; epizod; przerywnik|Seine Zeit in Paris war nur ein kurzes {Intermezzo}.|
@@ -153,6 +315,26 @@ unlängst||niedawno; ostatnio|Das wurde erst {unlängst} in einer Studie bestät
 mitunter||czasami; niekiedy; od czasu do czasu|Die Wartezeit kann {mitunter} mehrere Stunden betragen.|
 zuweilen||niekiedy; czasami; niekiedy bywa|{Zuweilen} vergisst er sogar seinen eigenen Namen.|
 anberaumen|beraumte an, hat anberaumt|wyznaczać; wyznaczyć|Das Gericht hat eine Verhandlung für Mai {anberaumt}.|
+die Retrospektive|+n|retrospektywa|Das Museum zeigt eine {Retrospektive} des Malers.|
+das Interregnum|Interregna|bezkrólewie; interregnum|Nach dem Tod des Kaisers folgte ein {Interregnum}.|
+der Äon|+en|eon; wieczność|Seit {Äonen} leuchten diese Sterne.|
+das Gros|-|większość; gros|Das {Gros} der Teilnehmer kam aus Asien.|
+das Säkulum|Säkula|stulecie; wiek|Ein solches Genie gibt es nur einmal in einem {Säkulum}.|
+terminieren|r|ustalić termin; zakończyć|Die Sitzung wurde auf den 3. Mai {terminiert}.|
+prolongieren|r|prolongować; przedłużyć|Der Vertrag wurde um ein Jahr {prolongiert}.|
+temporär||tymczasowy|Die Galerie ist nur {temporär} geöffnet.|
+sporadisch||sporadyczny|Er meldet sich nur {sporadisch}.|
+permanent||permanentny; stały|Unter dem Haus hört man {permanent} die U-Bahn.|
+simultan||symultaniczny; jednocześnie|Die Rede wird {simultan} übersetzt.|
+retrospektiv||z perspektywy czasu; retrospektywny|{Retrospektiv} betrachtet war das ein Fehler.|
+fortan||odtąd; od tej pory|Er verzieh ihr und {fortan} lebten sie glücklich.|
+alsbald||niebawem; wkrótce|Der Arzt kam {alsbald}.|
+jüngst||niedawno; ostatnio|Wie {jüngst} bekannt wurde, tritt er zurück.|
+dereinst||kiedyś; niegdyś|{Dereinst} werden unsere Enkel darüber lachen.|
+sukzessive||stopniowo; sukcesywnie|Die Preise werden {sukzessive} erhöht.|
+infinitesimal||nieskończenie mały|Die Abweichung ist {infinitesimal}.|
+exorbitant||horrendalny; niebotyczny|Die Mieten in München sind {exorbitant}.|
+
 # wyglad
 die Silhouette|+n|sylwetka; zarys|Die {Silhouette} des Doms zeichnet sich gegen den Abendhimmel ab.|
 die Opulenz|-|przepych; bogactwo|Die {Opulenz} des Ballsaals raubte ihnen den Atem.|
@@ -164,6 +346,22 @@ purpurn||purpurowy|Der Kardinal trägt ein {purpurnes} Gewand.|
 diaphan||diafaniczny; przeświecający; prześwitujący|Die {diaphanen} Wände der Kathedrale lassen das Licht durch.|
 grazil||smukły; wiotki; pełen gracji|Die {grazile} Gazelle sprang davon.|
 monströs||potworny; monstrualny|Die {monströse} Maschine füllte die ganze Halle.|
+die Ästhetik|+en|estetyka|Die {Ästhetik} des Bauhauses ist schlicht.|
+das Kolorit|+e|koloryt|Der Markt verleiht dem Viertel sein {Kolorit}.|
+die Kontur|+en|kontur; zarys|Im Nebel verschwammen die {Konturen}.|
+das Ornament|+e|ornament|Die Decke ist mit {Ornamenten} geschmückt.|
+die Blässe|-|bladość|Ihre {Blässe} beunruhigte den Arzt.|
+ostentativ||ostentacyjny|{Ostentativ} blickte sie auf die Uhr.|
+pompös||pompatyczny; okazały|Die Hochzeit war {pompös} und teuer.|
+ätherisch||eteryczny|Die Tänzerin wirkte beinahe {ätherisch}.|
+korpulent||korpulentny; tęgi|Der {korpulente} Herr passte kaum in den Sessel.|
+amorph||amorficzny; bezkształtny|Die Skulptur ist eine {amorphe} Masse.|
+bizarr||dziwaczny|Der Wind formte {bizarre} Felsen.|
+grotesk||groteskowy|Mit der Maske sah er {grotesk} aus.|
+azurblau||lazurowy|Über Capri spannt sich ein {azurblauer} Himmel.|
+kupferrot||miedzianorudy|Ihr {kupferrotes} Haar leuchtet in der Sonne.|
+blasiert||zblazowany|Mit {blasierter} Miene betrachtete er die Gäste.|
+
 # wolny
 das Steckenpferd|+e|konik; hobby|Die Astronomie ist sein {Steckenpferd}.|🔭
 das Potpourri|+s|wiązanka; składanka; mieszanka|Die Kapelle spielte ein {Potpourri} bekannter Melodien.|
@@ -173,6 +371,23 @@ die Muse|+n|muza|Die schöne Frau war die {Muse} des Malers.|
 fabulieren|r|fantazjować; zmyślać; snuć opowieści|Großvater konnte stundenlang {fabulieren}.|
 dilettantisch||dyletancki; amatorski; po amatorsku|Das Bild wurde {dilettantisch} restauriert.|
 brillant||znakomity; błyskotliwy; świetnie|Der Pianist spielte {brillant}.|🎹
+das Œuvre|+s|dorobek artystyczny; twórczość|Sein {Œuvre} umfasst über tausend Gemälde.|
+das Sujet|+s|temat; motyw|Das bevorzugte {Sujet} des Malers waren Seerosen.|
+die Persiflage|+n|parodia; persyflaż|Die Show ist eine {Persiflage} auf Castingsendungen.|
+die Satire|+n|satyra|„Was darf die {Satire}? Alles“, schrieb Tucholsky.|
+das Libretto|Libretti|libretto|Das {Libretto} der Oper schrieb Da Ponte.|
+die Kakofonie|+n|kakofonia|Das Hupen wurde zu einer {Kakofonie}.|
+der Virtuose|+n|wirtuoz|Paganini war ein {Virtuose} auf der Geige.|🎻
+das Debüt|+s|debiut|Mit zwanzig gab sie ihr {Debüt} an der Oper.|
+die Hommage|+n|hołd|Der Film ist eine {Hommage} an Chaplin.|
+der Mäzen|+e|mecenas|Ohne seinen {Mäzen} wäre der Maler verhungert.|
+rezitieren|r|recytować|Auswendig {rezitierte} sie Gedichte von Rilke.|
+brillieren|r|błyszczeć; brylować|In der Rolle des Hamlet {brillierte} er.|
+parodieren|r|parodiować|Der Komiker {parodiert} den Kanzler.|
+burlesk||burleskowy|Das {burleske} Stück sorgte für Gelächter.|
+virtuos||wirtuozowski; mistrzowski|{Virtuos} spielte sie die schwierige Sonate.|
+frivol||frywolny|Er erzählte ein paar {frivole} Witze.|
+
 # technologia
 das Novum|Nova|novum; nowość|Ein Auto ohne Fahrer war damals ein {Novum}.|
 das Artefakt|+e|artefakt|Die Archäologen fanden ein {Artefakt} aus der Bronzezeit.|🏺
@@ -180,6 +395,17 @@ das Pamphlet|+e|pamflet|Er verfasste ein {Pamphlet} gegen die Regierung.|
 implementieren|r|wdrażać; implementować; wdrożyć|Das Team wird die neue Funktion nächste Woche {implementieren}.|
 autark||samowystarczalny; niezależny|Dank Solaranlage ist das Haus energetisch {autark}.|☀️
 reißerisch||sensacyjny; krzykliwy; pod publiczkę|Boulevardblätter locken mit {reißerischen} Schlagzeilen.|🗞️
+die Apparatur|+en|aparatura|Im Labor steht eine komplizierte {Apparatur}.|
+die Innovation|+en|innowacja|Das Start-up lebt von {Innovationen}.|
+die Autarkie|-|samowystarczalność; autarkia|Mit Solarstrom strebt das Dorf nach {Autarkie}.|
+die Propaganda|-|propaganda|Der Sender verbreitet {Propaganda}.|
+die Glosse|+n|felieton satyryczny; glosa|In seiner {Glosse} verspottet er die Bahn.|
+das Feuilleton|+s|dział kulturalny; felieton|Die Buchkritik steht im {Feuilleton} der Zeitung.|
+kalibrieren|r|kalibrować|Vor der Messung muss man das Gerät {kalibrieren}.|
+konfigurieren|r|konfigurować|Der Administrator {konfiguriert} den Server.|
+antiquiert||przestarzały; staroświecki|Diese Software ist völlig {antiquiert}.|
+obskur||podejrzany; nieznany|Die Zahl stammt von einer {obskuren} Webseite.|
+
 # spoleczenstwo
 die Obrigkeit|+en|władza; zwierzchność|Die Untertanen gehorchten der {Obrigkeit}.|
 das Mandat|+e|mandat|Der Abgeordnete legte sein {Mandat} nieder.|
@@ -195,6 +421,36 @@ oktroyieren|r|narzucać; narzucić|Die Sieger wollten dem Volk ihre Kultur {oktr
 drakonisch||drakoński; drakońsko|Auf Drogenbesitz stehen dort {drakonische} Strafen.|
 obligat||obowiązkowy; nieodzowny|Zu Silvester gibt es das {obligate} Glas Sekt.|🥂
 prekär||niepewny; trudny; prekarny|Viele Künstler leben in {prekären} Verhältnissen.|
+die Hegemonie|+n|hegemonia|Rom errang die {Hegemonie} im Mittelmeerraum.|
+die Oligarchie|+n|oligarchia|Wenige Reiche regieren das Land, es ist eine {Oligarchie}.|
+die Despotie|+n|despocja; tyrania|Unter dem Zaren herrschte {Despotie}.|
+die Exekutive|+n|władza wykonawcza; egzekutywa|Die Regierung ist die {Exekutive}.|
+die Judikative|+n|władza sądownicza|Die Gerichte bilden die {Judikative}.|
+das Veto|+s|weto|Russland legte im Sicherheitsrat sein {Veto} ein.|
+das Plebiszit|+e|plebiscyt|Über den Anschluss entschied ein {Plebiszit}.|
+die Immunität|+en|immunitet; odporność|Das Parlament hob die {Immunität} des Abgeordneten auf.|
+der/das Pogrom|+e|pogrom|In der Nacht kam es zu einem {Pogrom} gegen die Juden.|
+das Embargo|+s|embargo|Die UNO verhängte ein {Embargo} gegen das Land.|
+die Annexion|+en|aneksja|Die {Annexion} der Krim verletzte das Völkerrecht.|
+die Doktrin|+en|doktryna|Die neue {Doktrin} erlaubt den Erstschlag.|
+das Dogma|Dogmen|dogmat|Die Kirche hält am {Dogma} fest.|
+die Ketzerei|+en|herezja|Galilei wurde der {Ketzerei} angeklagt.|
+die Askese|-|asceza|Der Mönch lebt in strenger {Askese}.|
+das Sakrileg|+e|świętokradztwo|Pizza mit Ananas gilt in Italien als {Sakrileg}.|
+der Obskurantismus|-|obskurantyzm; ciemnota|Voltaire kämpfte gegen den {Obskurantismus}.|
+das Komplott|+e|spisek; knowanie|Brutus gehörte zum {Komplott} gegen Caesar.|
+die Intrige|+n|intryga|Durch eine {Intrige} verlor sie ihren Posten.|
+abdanken|r+ab|abdykować|Der Kaiser musste 1918 {abdanken}.|
+proklamieren|r|proklamować; ogłosić|1918 wurde die Republik {proklamiert}.|
+ratifizieren|r|ratyfikować|Das Parlament hat den Vertrag {ratifiziert}.|
+sanktionieren|r|usankcjonować; nałożyć sankcje|Verstöße werden streng {sanktioniert}.|
+ächten|r|potępić; wyjąć spod prawa|Die Staatengemeinschaft {ächtet} Chemiewaffen.|
+usurpieren|r|uzurpować sobie|Der General {usurpierte} die Macht.|
+legitim||uprawniony; zasadny|Der Wunsch nach mehr Lohn ist {legitim}.|
+subversiv||wywrotowy|Die Zensur verbot das {subversive} Lied.|
+egalitär||egalitarny|In der {egalitären} Gesellschaft gibt es keinen Adel.|
+despotisch||despotyczny|Der {despotische} Herrscher duldete keinen Widerspruch.|
+
 # codziennosc
 die Krux|-|sęk; sedno problemu; trudność|Die {Krux} an der Sache ist, dass uns das Geld fehlt.|
 die Lappalie|+n|błahostka; drobnostka|Wegen so einer {Lappalie} streiten wir doch nicht!|
@@ -209,6 +465,29 @@ verhunzen|r|spartaczyć; zepsuć; sknocić|Der Friseur hat mir die Haare total {
 tunlichst||w miarę możliwości; najlepiej; koniecznie|Solche Fehler sollte man {tunlichst} vermeiden.|
 probat||wypróbowany; sprawdzony|Honig ist ein {probates} Mittel gegen Husten.|🍯
 vertrackt||zawiły; zagmatwany; skomplikowany|Die Lage ist {vertrackt}, niemand sieht eine Lösung.|
+die Malaise|+n|marazm; kłopotliwe położenie|Die wirtschaftliche {Malaise} dauert an.|
+das Fiasko|+s|fiasko; klapa|Die Premiere war ein {Fiasko}.|
+das Debakel|=|klęska; blamaż|Das 0:7 war ein {Debakel}.|
+die Bredouille|+n|tarapaty|Ohne Geld und Pass saß er in der {Bredouille}.|
+die Misere|+n|nędza; opłakany stan|Aus dieser {Misere} hilft uns niemand.|
+das Provisorium|Provisorien|prowizorka; rozwiązanie tymczasowe|Nichts hält länger als ein {Provisorium}.|
+das Tohuwabohu|+s|rozgardiasz; totalny chaos|Im Kinderzimmer herrscht ein {Tohuwabohu}.|
+der Habitus|-|sposób bycia; habitus|Sein ganzer {Habitus} verrät den Aristokraten.|
+die Marotte|+n|dziwactwo; mania|Nur mit Hut zu schlafen ist eine seiner {Marotten}.|
+das Faible|+s|słabość|Sie hat ein {Faible} für teure Schuhe.|
+kaschieren|r|maskować; tuszować|Mit Make-up {kaschiert} sie ihre Augenringe.|
+konfiszieren|r|skonfiskować|Der Lehrer {konfiszierte} das Handy.|
+malträtieren|r|maltretować|Mit dem Hammer {malträtiert} er das alte Klavier.|
+strapazieren|r|nadwyrężać; nadużywać|{Strapaziere} meine Geduld nicht!|
+verschmähen|r|wzgardzić; pogardzić|Ein Stück Torte hat er noch nie {verschmäht}.|
+bewenden lassen||poprzestać na|Lassen wir es bei einer Verwarnung {bewenden}.|
+minutiös||drobiazgowy; skrupulatny|Der Raub war {minutiös} geplant.|
+banal||banalny|Die Lösung war ganz {banal}.|
+fatal||fatalny; zgubny|Das war ein {fataler} Irrtum.|
+desaströs||katastrofalny|Die Wahl endete {desaströs} für die Partei.|
+desolat||opłakany; rozpaczliwy|Das Haus ist in einem {desolaten} Zustand.|
+obsessiv||obsesyjny|{Obsessiv} wäscht er sich zwanzigmal am Tag die Hände.|
+
 # komunikacja
 die Eloquenz|-|elokwencja; krasomówstwo|Mit ihrer {Eloquenz} überzeugt die Anwältin jeden Richter.|
 der Euphemismus|Euphemismen|eufemizm|„Entschlafen“ ist ein {Euphemismus} für „sterben“.|
@@ -229,6 +508,46 @@ sakrosankt||nietykalny; święty|Seine Mittagspause ist ihm {sakrosankt}.|
 mitnichten||bynajmniej; w żadnym razie; wcale nie|Glaubst du, er hätte sich entschuldigt? {Mitnichten}!|
 gleichwohl||niemniej; jednakże; mimo to|Das Risiko ist groß, {gleichwohl} wagen wir es.|
 mithin||zatem; tym samym; a więc|Er ist volljährig und {mithin} voll geschäftsfähig.|
+das Credo|+s|credo; wyznanie wiary|„Weniger ist mehr“ lautet sein {Credo}.|
+das Plädoyer|+s|mowa końcowa; płomienna obrona|In seinem {Plädoyer} forderte der Anwalt Freispruch.|
+die Polemik|+en|polemika|Seine Rede war reine {Polemik}.|
+die Rhetorik|-|retoryka|Cicero war ein Meister der {Rhetorik}.|
+die Phrase|+n|frazes; zwrot|Der Politiker drischt nur leere {Phrasen}.|
+das Diktum|Dikta|powiedzenie; sentencja|Nach einem {Diktum} Adornos gibt es kein richtiges Leben im falschen.|
+die Replik|+en|replika; riposta|Ihre {Replik} war kurz und scharf.|
+der Affekt|+e|afekt; wzburzenie|Er tötete im {Affekt}.|
+das Lamento|+s|lament; biadolenie|Ich kann sein {Lamento} über das Wetter nicht mehr hören.|
+die Metapher|+n|metafora|„Kamel, das Schiff der Wüste“ ist eine {Metapher}.|
+die Ironie|+n|ironia|Die {Ironie} des Schicksals wollte es anders.|
+das Kauderwelsch|-|bełkot; niezrozumiały język|Das juristische {Kauderwelsch} versteht kein Mensch.|
+polemisieren|r|polemizować|Der Kritiker {polemisiert} gegen das moderne Theater.|
+lamentieren|r|biadolić; lamentować|Hör auf zu {lamentieren} und tu etwas!|
+schwadronieren|r|perorować; pleść|Am Stammtisch {schwadroniert} er über Politik.|
+parieren|r|odparować; odeprzeć|Geschickt {parierte} sie die Frage des Reporters.|
+reklamieren|r|reklamować; rościć sobie|Sie {reklamiert} die defekte Kaffeemaschine.|
+tangieren|r|dotykać; obchodzić|Die Kritik {tangiert} mich nicht.|
+eruieren|r|ustalić; wybadać|Die Polizei versucht, die Ursache zu {eruieren}.|
+antizipieren|r|antycypować; przewidzieć|Ein guter Torwart {antizipiert} den Schuss.|
+implizieren|r|implikować; zawierać w sobie|Diese Frage {impliziert}, dass ich schuld bin.|
+kolportieren|r|rozpowszechniać; kolportować|Die Zeitung {kolportierte} das Gerücht.|
+sich mokieren|r|wyśmiewać się; pokpiwać|Sie {mokierte} sich über seinen Akzent.|
+parlieren|r|konwersować|Beim Empfang {parlierten} die Gäste auf Französisch.|
+dezidiert||zdecydowany; stanowczy|Er vertritt eine {dezidierte} Meinung.|
+dubios||podejrzany; wątpliwy|Er macht {dubiose} Geschäfte.|
+explizit||wyraźny; eksplicytny|Das hat sie {explizit} verboten.|
+implizit||domyślny; implicytny|Der Text enthält {implizit} eine Drohung.|
+kryptisch||zagadkowy; enigmatyczny|Seine {kryptische} Nachricht verstand niemand.|
+pathetisch||patetyczny|Die {pathetische} Rede rührte manche zu Tränen.|
+prägnant||zwięzły; lapidarny|Fassen Sie sich kurz und {prägnant}!|
+tendenziös||tendencyjny|Der Bericht ist {tendenziös} und unfair.|
+trivial||trywialny|Die Aufgabe ist {trivial}, jedes Kind kann sie lösen.|
+kategorisch||kategoryczny|Er lehnte den Vorschlag {kategorisch} ab.|
+dezent||dyskretny; subtelny|Sie trägt {dezentes} Make-up.|
+freilich||oczywiście; co prawda|{Freilich} ist das nicht sicher.|
+wohlgemerkt||zaznaczam; trzeba zaznaczyć|Er ist, {wohlgemerkt}, erst zwölf Jahre alt.|
+respektive||względnie; lub też|Die Karten kosten zehn {respektive} zwanzig Euro.|
+ergo||zatem; ergo|Er hat ein Alibi, {ergo} ist er unschuldig.|
+
 # zwroty
 mit dem Zaunpfahl winken||dawać wyraźnie do zrozumienia; robić wyraźną aluzję|Sie erwähnte den Ring zum dritten Mal: ein Wink mit dem {Zaunpfahl}.|
 das Kind mit dem Bade ausschütten||wylać dziecko z kąpielą; wylewać dziecko z kąpielą|Reformieren ja, aber man darf nicht das {Kind} mit dem Bade ausschütten.|🛁
@@ -242,3 +561,14 @@ jemandem reinen Wein einschenken||powiedzieć komuś całą prawdę; mówić pro
 ins Hintertreffen geraten||zostać w tyle; zostawać w tyle|Ohne Digitalisierung gerät die Firma ins {Hintertreffen}.|
 zu Kreuze kriechen||korzyć się; ukorzyć się; pokajać się|Nach dem Skandal musste er vor dem Chef zu {Kreuze} kriechen.|
 von Pontius zu Pilatus laufen||chodzić od Annasza do Kajfasza|Für diesen Stempel musste ich von {Pontius} zu Pilatus laufen.|
+den Stein ins Rollen bringen||wprawić sprawę w ruch; uruchomić lawinę|Ein anonymer Brief brachte den {Stein} ins Rollen.|
+jemandem Honig ums Maul schmieren||kadzić komuś; podlizywać się|Er schmiert dem Chef {Honig} ums Maul.|🍯
+den Teufel an die Wand malen||wywoływać wilka z lasu; krakać|Mal nicht gleich den {Teufel} an die Wand!|
+Perlen vor die Säue werfen||rzucać perły przed wieprze|Ihnen Mozart vorzuspielen heißt {Perlen} vor die Säue werfen.|
+das Damoklesschwert|+er|miecz Damoklesa|Über der Firma hängt das {Damoklesschwert} der Insolvenz.|
+den gordischen Knoten durchschlagen||przeciąć węzeł gordyjski|Mit dem Kompromiss wurde der gordische {Knoten} durchschlagen.|
+sich mit fremden Federn schmücken||stroić się w cudze piórka|Die Idee war von mir, er schmückt sich mit fremden {Federn}.|🪶
+Krokodilstränen weinen||ronić krokodyle łzy|Der Erbe weinte am Grab {Krokodilstränen}.|🐊
+etwas ad absurdum führen||doprowadzić do absurdu|Mit einem Beispiel führte sie seine These ad {absurdum}.|
+Tacheles reden||mówić bez ogródek; mówić wprost|Genug geplaudert, jetzt müssen wir {Tacheles} reden.|
+in medias res gehen||przejść od razu do rzeczy|Ohne Einleitung ging der Redner in {medias} res.|
